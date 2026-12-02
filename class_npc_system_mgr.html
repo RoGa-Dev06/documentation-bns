@@ -1,0 +1,2394 @@
+<!-- HTML header for doxygen 1.18.0-->
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Bear Next Sword: Référence de la classe NpcSystemMgr</title>
+<link rel="icon" href="favicon.svg" type="image/x-icon" />
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript" src="darkmode_toggle.js"></script>
+<script type="text/javascript" src="branding.js"></script>
+<link href="stylesheet.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectlogo"><img alt="Logo" src="logo.svg"/></td>
+  <td id="projectalign">
+   <div id="projectname">Bear Next Sword<span id="projectnumber">&#160;1.0.0</span>
+   </div>
+   <div id="projectbrief">Documentation du code C# de mon jeu BNS, que je crée dans le but d&#39;une game jam</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<div class="roga-header-strip">
+  <div class="roga-brand-lockup">
+    <a class="roga-brand-name" href="index.html">RoGa Dev</a>
+    <span class="roga-brand-tagline">Développement, jeux vidéo et création</span>
+  </div>
+  <nav class="roga-social-links" aria-label="Réseaux sociaux de RoGa Dev">
+    <a href="https://www.twitch.tv/roga_dev" target="_blank" rel="noopener noreferrer">Twitch <span>@roga_dev</span></a>
+    <a href="https://www.tiktok.com/@roga_dev" target="_blank" rel="noopener noreferrer">TikTok <span>@roga_dev</span></a>
+    <a href="https://www.youtube.com/@roga_dev" target="_blank" rel="noopener noreferrer">YouTube <span>@roga_dev</span></a>
+  </nav>
+  <a class="roga-download-link" href="https://roga-dev.itch.io/bear-next-sword" target="_blank" rel="noopener noreferrer">Télécharger le jeu</a>
+</div>
+<!-- end header part -->
+<!-- Généré par Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Recherche" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('class_npc_system_mgr.html','','class_npc_system_mgr-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Chargement...</div>
+<div class="SRStatus" id="Searching">Recherche...</div>
+<div class="SRStatus" id="NoMatches">Aucune correspondance</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Référence de la classe NpcSystemMgr</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="dynheader">
+Graphe d'héritage de NpcSystemMgr:</div>
+<div class="dyncontent">
+ <div class="center">
+  <img src="class_npc_system_mgr.png" alt=""/>
+ </div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Fonctions membres publiques</h2></td></tr>
+<tr class="memitem:a85057fb3e8a3c581229963862bea30c0" id="r_a85057fb3e8a3c581229963862bea30c0"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a85057fb3e8a3c581229963862bea30c0">AgentHasArrived</a> ()</td></tr>
+<tr class="memitem:a4b09655de0b56a08ec878495ca0c6557" id="r_a4b09655de0b56a08ec878495ca0c6557"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4b09655de0b56a08ec878495ca0c6557">Bow</a> ()</td></tr>
+<tr class="memitem:a170265d758324d22301a8b1c97a992d8" id="r_a170265d758324d22301a8b1c97a992d8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a170265d758324d22301a8b1c97a992d8">CancelFidget</a> ()</td></tr>
+<tr class="memitem:a56f3caaf746852f8ec9f8e9b0ebee671" id="r_a56f3caaf746852f8ec9f8e9b0ebee671"><td class="memItemLeft"><a class="el" href="class_npc_state.html">NpcState</a>&#160;</td><td class="memItemRight"><a class="el" href="#a56f3caaf746852f8ec9f8e9b0ebee671">GetActivityState</a> (<a class="el" href="_list_enum_8cs.html#a9f220fe73fffb59e32f4e5d946ba8db3">NpcActivity</a> activity)</td></tr>
+<tr class="memitem:a245ce8880c3a4e637b8a15160e0bbf6a" id="r_a245ce8880c3a4e637b8a15160e0bbf6a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a245ce8880c3a4e637b8a15160e0bbf6a">Greet</a> ()</td></tr>
+<tr class="memitem:a48ec28c2b8792b54f27ec6cc16f76df0" id="r_a48ec28c2b8792b54f27ec6cc16f76df0"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a48ec28c2b8792b54f27ec6cc16f76df0">MoveAgentTo</a> (Vector3 target)</td></tr>
+<tr class="memitem:a1b81d7fd25596d103f6f804dff9c84d9" id="r_a1b81d7fd25596d103f6f804dff9c84d9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1b81d7fd25596d103f6f804dff9c84d9">NotifyArrived</a> ()</td></tr>
+<tr class="memitem:a9d51f821d2840ac1ed79b2fb30fef0a4" id="r_a9d51f821d2840ac1ed79b2fb30fef0a4"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9d51f821d2840ac1ed79b2fb30fef0a4">PauseAgent</a> ()</td></tr>
+<tr class="memitem:a710d55f320b3afd98151302bca147225" id="r_a710d55f320b3afd98151302bca147225"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a710d55f320b3afd98151302bca147225">ResetTrigger</a> ()</td></tr>
+<tr class="memitem:a64c693034e5c6ec18864c4376b157d0f" id="r_a64c693034e5c6ec18864c4376b157d0f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a64c693034e5c6ec18864c4376b157d0f">ResumeAgent</a> ()</td></tr>
+<tr class="memitem:a8125d30da2e0baebfcb1565f3a7d2498" id="r_a8125d30da2e0baebfcb1565f3a7d2498"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8125d30da2e0baebfcb1565f3a7d2498">ReturnToLocomotion</a> ()</td></tr>
+<tr class="memitem:a0ab9f26422489b1d64db8a65fcec4782" id="r_a0ab9f26422489b1d64db8a65fcec4782"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a0ab9f26422489b1d64db8a65fcec4782">SetActivityParameter</a> (<a class="el" href="_list_enum_8cs.html#a9f220fe73fffb59e32f4e5d946ba8db3">NpcActivity</a> activity)</td></tr>
+<tr class="memitem:a629fbfdefcf17abcd8d2b38f18b59552" id="r_a629fbfdefcf17abcd8d2b38f18b59552"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a629fbfdefcf17abcd8d2b38f18b59552">SetDeadParameter</a> (bool value)</td></tr>
+<tr class="memitem:a386ce3a365b16b0dfb72e276b8397d82" id="r_a386ce3a365b16b0dfb72e276b8397d82"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a386ce3a365b16b0dfb72e276b8397d82">SetPanicParameter</a> (bool value)</td></tr>
+<tr class="memitem:a95170b39406dfdb4d77aae0735ed4349" id="r_a95170b39406dfdb4d77aae0735ed4349"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a95170b39406dfdb4d77aae0735ed4349">SetUpperLayerWeight</a> (float weight)</td></tr>
+<tr class="memitem:a38a928deb2e77d39f8f17fa4dea7fb8d" id="r_a38a928deb2e77d39f8f17fa4dea7fb8d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a38a928deb2e77d39f8f17fa4dea7fb8d">StopAgent</a> ()</td></tr>
+<tr class="memitem:a6c1e87f2340870397a3b6dfd36cb990d" id="r_a6c1e87f2340870397a3b6dfd36cb990d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6c1e87f2340870397a3b6dfd36cb990d">TransitionTo</a> (<a class="el" href="class_npc_state.html">NpcState</a> nextState)</td></tr>
+<tr class="memitem:a566f58f80f1d06b4cfabba979eb8f156" id="r_a566f58f80f1d06b4cfabba979eb8f156"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a566f58f80f1d06b4cfabba979eb8f156">TriggerBow</a> ()</td></tr>
+<tr class="memitem:a32d01428b4387038f3a89bbb57ec023d" id="r_a32d01428b4387038f3a89bbb57ec023d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a32d01428b4387038f3a89bbb57ec023d">TriggerFidget</a> ()</td></tr>
+<tr class="memitem:a67076cb9c90f11699ce4f777a4e18fae" id="r_a67076cb9c90f11699ce4f777a4e18fae"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a67076cb9c90f11699ce4f777a4e18fae">TriggerGreet</a> ()</td></tr>
+<tr class="memitem:a7ac4dde3b508edfe66606361334fac85" id="r_a7ac4dde3b508edfe66606361334fac85"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7ac4dde3b508edfe66606361334fac85">TriggerHit</a> ()</td></tr>
+<tr class="memitem:aacf6cf82ecf8244ca72a4ac583cf38ba" id="r_aacf6cf82ecf8244ca72a4ac583cf38ba"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aacf6cf82ecf8244ca72a4ac583cf38ba">TryGetRandomPoint</a> (out Vector3 point)</td></tr>
+<tr class="memitem:a1b288a2cb5004d941b359e8428bbf60e" id="r_a1b288a2cb5004d941b359e8428bbf60e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1b288a2cb5004d941b359e8428bbf60e">UseRunSpeed</a> ()</td></tr>
+<tr class="memitem:aa325c24f0f50ebce33f447f10ce962ff" id="r_aa325c24f0f50ebce33f447f10ce962ff"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa325c24f0f50ebce33f447f10ce962ff">UseWalkSpeed</a> ()</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Attributs publics</h2></td></tr>
+<tr class="memitem:a9875b07134c7bb4d0656dda78f5e9fc8" id="r_a9875b07134c7bb4d0656dda78f5e9fc8"><td class="memItemLeft">readonly <a class="el" href="class_npc_dead_state.html">NpcDeadState</a>&#160;</td><td class="memItemRight"><a class="el" href="#a9875b07134c7bb4d0656dda78f5e9fc8">dead</a> = new()</td></tr>
+<tr class="memitem:a7b7e7ba838998322be31b443930bce17" id="r_a7b7e7ba838998322be31b443930bce17"><td class="memItemLeft">Vector2&#160;</td><td class="memItemRight"><a class="el" href="#a7b7e7ba838998322be31b443930bce17">fidgetDelay</a> = new Vector2(8, 15)</td></tr>
+<tr class="memitem:a57dbbbc6f06aff80d92fdff4f09686d2" id="r_a57dbbbc6f06aff80d92fdff4f09686d2"><td class="memItemLeft">readonly <a class="el" href="class_npc_hit_state.html">NpcHitState</a>&#160;</td><td class="memItemRight"><a class="el" href="#a57dbbbc6f06aff80d92fdff4f09686d2">hit</a> = new()</td></tr>
+<tr class="memitem:a28bbc8e6efec33386e71f10740f8c7af" id="r_a28bbc8e6efec33386e71f10740f8c7af"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a28bbc8e6efec33386e71f10740f8c7af">hitRecoverTime</a> = 1</td></tr>
+<tr class="memitem:a0aef2bd5752934aa027e5c7de1deb913" id="r_a0aef2bd5752934aa027e5c7de1deb913"><td class="memItemLeft">readonly <a class="el" href="class_npc_idle_state.html">NpcIdleState</a>&#160;</td><td class="memItemRight"><a class="el" href="#a0aef2bd5752934aa027e5c7de1deb913">idle</a> = new()</td></tr>
+<tr class="memitem:a56b7b020efe1787bee844fab617a722f" id="r_a56b7b020efe1787bee844fab617a722f"><td class="memItemLeft">readonly <a class="el" href="class_npc_move_state.html">NpcMoveState</a>&#160;</td><td class="memItemRight"><a class="el" href="#a56b7b020efe1787bee844fab617a722f">move</a> = new()</td></tr>
+<tr class="memitem:a0ab2310336eb4b4383f5ca407b30dd1a" id="r_a0ab2310336eb4b4383f5ca407b30dd1a"><td class="memItemLeft">readonly <a class="el" href="class_npc_panic_state.html">NpcPanicState</a>&#160;</td><td class="memItemRight"><a class="el" href="#a0ab2310336eb4b4383f5ca407b30dd1a">panic</a> = new()</td></tr>
+<tr class="memitem:a348b60aa913d611e75aebd219a323ec6" id="r_a348b60aa913d611e75aebd219a323ec6"><td class="memItemLeft">readonly <a class="el" href="class_npc_activity_state.html">NpcActivityState</a>&#160;</td><td class="memItemRight"><a class="el" href="#a348b60aa913d611e75aebd219a323ec6">pray</a> = new(<a class="el" href="_list_enum_8cs.html#a9f220fe73fffb59e32f4e5d946ba8db3acf41c7c565972c06445458d3c53a9a29">NpcActivity.Pray</a>)</td></tr>
+<tr class="memitem:a1737b6d513d5cdeaf6f94bb4d1987a72" id="r_a1737b6d513d5cdeaf6f94bb4d1987a72"><td class="memItemLeft">readonly <a class="el" href="class_npc_activity_state.html">NpcActivityState</a>&#160;</td><td class="memItemRight"><a class="el" href="#a1737b6d513d5cdeaf6f94bb4d1987a72">sit</a> = new(<a class="el" href="_list_enum_8cs.html#a9f220fe73fffb59e32f4e5d946ba8db3a0ba672e3acbda6fa67c1f7b32f139979">NpcActivity.Sit</a>)</td></tr>
+<tr class="memitem:ae02c592d280c19eb1bf1ecbe317619a3" id="r_ae02c592d280c19eb1bf1ecbe317619a3"><td class="memItemLeft">readonly <a class="el" href="class_npc_activity_state.html">NpcActivityState</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae02c592d280c19eb1bf1ecbe317619a3">sleep</a> = new(<a class="el" href="_list_enum_8cs.html#a9f220fe73fffb59e32f4e5d946ba8db3a243924bfd56a682be235638b53961e09">NpcActivity.Sleep</a>)</td></tr>
+<tr class="memitem:a6066ab538b3515e20ebf13b2c498cbb2" id="r_a6066ab538b3515e20ebf13b2c498cbb2"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a6066ab538b3515e20ebf13b2c498cbb2">stuckTimeout</a> = 3</td></tr>
+<tr class="memitem:ab3e76ef19a182cfddd5c7280e221b8f6" id="r_ab3e76ef19a182cfddd5c7280e221b8f6"><td class="memItemLeft">readonly <a class="el" href="class_npc_activity_state.html">NpcActivityState</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab3e76ef19a182cfddd5c7280e221b8f6">talk</a> = new(<a class="el" href="_list_enum_8cs.html#a9f220fe73fffb59e32f4e5d946ba8db3ad7663fa42334fe2bdff69b245bf44c7e">NpcActivity.Talk</a>)</td></tr>
+<tr class="memitem:ad3336cf108f090830e28f233df3b76d1" id="r_ad3336cf108f090830e28f233df3b76d1"><td class="memItemLeft"><a class="el" href="class_terrain_service.html">TerrainService</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad3336cf108f090830e28f233df3b76d1">terrain</a></td></tr>
+<tr class="memitem:a0feb67b5a99545dbc8003018d96ff18e" id="r_a0feb67b5a99545dbc8003018d96ff18e"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a0feb67b5a99545dbc8003018d96ff18e">wander</a> = true</td></tr>
+<tr class="memitem:acf5096028ba6a0ae321ed07cf78a5c5e" id="r_acf5096028ba6a0ae321ed07cf78a5c5e"><td class="memItemLeft">Vector2&#160;</td><td class="memItemRight"><a class="el" href="#acf5096028ba6a0ae321ed07cf78a5c5e">wanderPause</a> = new Vector2(3, 8)</td></tr>
+<tr class="memitem:a3a51052d5f5164a1fcd45356f5bb577d" id="r_a3a51052d5f5164a1fcd45356f5bb577d"><td class="memItemLeft">readonly <a class="el" href="class_npc_activity_state.html">NpcActivityState</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3a51052d5f5164a1fcd45356f5bb577d">work</a> = new(<a class="el" href="_list_enum_8cs.html#a9f220fe73fffb59e32f4e5d946ba8db3a0f9263536b9fc61ada745644735bfd8f">NpcActivity.Work</a>)</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-properties" class="groupheader"><a id="properties" name="properties"></a>
+Propriétés</h2></td></tr>
+<tr class="memitem:af6d59097801c77e12ddbcfdefde53e63" id="r_af6d59097801c77e12ddbcfdefde53e63"><td class="memItemLeft">NavMeshAgent&#160;</td><td class="memItemRight"><a class="el" href="#af6d59097801c77e12ddbcfdefde53e63">Agent</a><code> [get, private set]</code></td></tr>
+<tr class="memitem:a808efef1aa4c4209b0cee3039e666652" id="r_a808efef1aa4c4209b0cee3039e666652"><td class="memItemLeft">Animator&#160;</td><td class="memItemRight"><a class="el" href="#a808efef1aa4c4209b0cee3039e666652">Anim</a><code> [get, private set]</code></td></tr>
+<tr class="memitem:a57610a8e35418a7c0f1187d8ee8690d8" id="r_a57610a8e35418a7c0f1187d8ee8690d8"><td class="memItemLeft"><a class="el" href="_list_enum_8cs.html#a9f220fe73fffb59e32f4e5d946ba8db3">NpcActivity</a>&#160;</td><td class="memItemRight"><a class="el" href="#a57610a8e35418a7c0f1187d8ee8690d8">CurrentActivity</a><code> [get]</code></td></tr>
+<tr class="memitem:a61339f3ef0a9de5619b6f37ee8bb4944" id="r_a61339f3ef0a9de5619b6f37ee8bb4944"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a61339f3ef0a9de5619b6f37ee8bb4944">CurrentSpeed</a><code> [get]</code></td></tr>
+<tr class="memitem:a896bd30c1ee3f58678dd3ff9ce438ff5" id="r_a896bd30c1ee3f58678dd3ff9ce438ff5"><td class="memItemLeft"><a class="el" href="class_npc_state.html">NpcState</a>&#160;</td><td class="memItemRight"><a class="el" href="#a896bd30c1ee3f58678dd3ff9ce438ff5">CurrentState</a><code> [get, private set]</code></td></tr>
+<tr class="memitem:aa0c975aecfa45f0befaaf34eee83aa1f" id="r_aa0c975aecfa45f0befaaf34eee83aa1f"><td class="memItemLeft">Vector3&#160;</td><td class="memItemRight"><a class="el" href="#aa0c975aecfa45f0befaaf34eee83aa1f">Destination</a><code> [get, set]</code></td></tr>
+<tr class="memitem:a4f515e776dcd06a0ce9caa2b2fe26dfd" id="r_a4f515e776dcd06a0ce9caa2b2fe26dfd"><td class="memItemLeft">Vector3&#160;</td><td class="memItemRight"><a class="el" href="#a4f515e776dcd06a0ce9caa2b2fe26dfd">HomePosition</a><code> [get, private set]</code></td></tr>
+<tr class="memitem:ad04ff1c59736f9dd9b046454880f0178" id="r_ad04ff1c59736f9dd9b046454880f0178"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ad04ff1c59736f9dd9b046454880f0178">IsDead</a><code> [get]</code></td></tr>
+<tr class="memitem:a472771a62eb7d9aeddf50b807a0d2ffa" id="r_a472771a62eb7d9aeddf50b807a0d2ffa"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a472771a62eb7d9aeddf50b807a0d2ffa">IsPanicking</a><code> [get]</code></td></tr>
+<tr class="memitem:a8559cde8be07d02df81e3f014cafb2ab" id="r_a8559cde8be07d02df81e3f014cafb2ab"><td class="memItemLeft"><a class="el" href="class_npc_state.html">NpcState</a>&#160;</td><td class="memItemRight"><a class="el" href="#a8559cde8be07d02df81e3f014cafb2ab">PreviousState</a><code> [get, private set]</code></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-events" class="groupheader"><a id="events" name="events"></a>
+Événements</h2></td></tr>
+<tr class="memitem:a73d73cdea6671c22ba79424c27b068f6" id="r_a73d73cdea6671c22ba79424c27b068f6"><td class="memItemLeft">Action&#160;</td><td class="memItemRight"><a class="el" href="#a73d73cdea6671c22ba79424c27b068f6">arrived</a></td></tr>
+<tr class="memitem:a7938c47dee81106191b627f39d6edcc3" id="r_a7938c47dee81106191b627f39d6edcc3"><td class="memItemLeft">Action&lt; <a class="el" href="class_npc_state.html">NpcState</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a7938c47dee81106191b627f39d6edcc3">stateChange</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Fonctions membres privées</h2></td></tr>
+<tr class="memitem:a94aac7a98d01dfd9e415b7533a51030c" id="r_a94aac7a98d01dfd9e415b7533a51030c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a94aac7a98d01dfd9e415b7533a51030c">ApplyCategoryPreset</a> ()</td></tr>
+<tr class="memitem:a698ae93468393e3f70f715be04de0ce2" id="r_a698ae93468393e3f70f715be04de0ce2"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a698ae93468393e3f70f715be04de0ce2">Awake</a> ()</td></tr>
+<tr class="memitem:aa6bfcf6a806840ecdcf0d0023686a877" id="r_aa6bfcf6a806840ecdcf0d0023686a877"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa6bfcf6a806840ecdcf0d0023686a877">DetectCategoryFromName</a> ()</td></tr>
+<tr class="memitem:abd3652cd2d60fdb4d37c422fe93f8bd7" id="r_abd3652cd2d60fdb4d37c422fe93f8bd7"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#abd3652cd2d60fdb4d37c422fe93f8bd7">Die</a> ()</td></tr>
+<tr class="memitem:a39d3e07ac592f46d8b12268af1989086" id="r_a39d3e07ac592f46d8b12268af1989086"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a39d3e07ac592f46d8b12268af1989086">GetAnimatorParameters</a> ()</td></tr>
+<tr class="memitem:a205c1b031f73fc90e674cd9faf4636c0" id="r_a205c1b031f73fc90e674cd9faf4636c0"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a205c1b031f73fc90e674cd9faf4636c0">HasParameter</a> (string p)</td></tr>
+<tr class="memitem:a691a04c4db29c29bad47383d8f2dff78" id="r_a691a04c4db29c29bad47383d8f2dff78"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a691a04c4db29c29bad47383d8f2dff78">Hit</a> ()</td></tr>
+<tr class="memitem:acddb9ab83d0de0a38b487c6f2e84d9ef" id="r_acddb9ab83d0de0a38b487c6f2e84d9ef"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#acddb9ab83d0de0a38b487c6f2e84d9ef">Initialize</a> (<a class="el" href="class_npc_state.html">NpcState</a> state)</td></tr>
+<tr class="memitem:ae1f56e0d66d36bbc4a8b748678bea67b" id="r_ae1f56e0d66d36bbc4a8b748678bea67b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae1f56e0d66d36bbc4a8b748678bea67b">MoveTo</a> (Vector3 destination)</td></tr>
+<tr class="memitem:a8a741826ec7fa40758576bf17e2281f8" id="r_a8a741826ec7fa40758576bf17e2281f8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8a741826ec7fa40758576bf17e2281f8">OnDrawGizmosSelected</a> ()</td></tr>
+<tr class="memitem:a94f9114101296fb4935c96f35d5a2fed" id="r_a94f9114101296fb4935c96f35d5a2fed"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a94f9114101296fb4935c96f35d5a2fed">OnValidate</a> ()</td></tr>
+<tr class="memitem:a4d7eb051543011505b46303f069656cc" id="r_a4d7eb051543011505b46303f069656cc"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a4d7eb051543011505b46303f069656cc">PlaceOnNavMesh</a> ()</td></tr>
+<tr class="memitem:a2fcf942e5ec83651d0aaf103b399fd8f" id="r_a2fcf942e5ec83651d0aaf103b399fd8f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2fcf942e5ec83651d0aaf103b399fd8f">Reset</a> ()</td></tr>
+<tr class="memitem:a9ce66645af0a7789fcefaf0554da6175" id="r_a9ce66645af0a7789fcefaf0554da6175"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9ce66645af0a7789fcefaf0554da6175">Revive</a> ()</td></tr>
+<tr class="memitem:af9dfb6674d9aac0d49e02eb4ef7fc23f" id="r_af9dfb6674d9aac0d49e02eb4ef7fc23f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af9dfb6674d9aac0d49e02eb4ef7fc23f">SetActivity</a> (<a class="el" href="_list_enum_8cs.html#a9f220fe73fffb59e32f4e5d946ba8db3">NpcActivity</a> activity)</td></tr>
+<tr class="memitem:aa8414bdd748e76010dfab7cf82683f8f" id="r_aa8414bdd748e76010dfab7cf82683f8f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa8414bdd748e76010dfab7cf82683f8f">SetPanic</a> (bool panic)</td></tr>
+<tr class="memitem:af57206b7a33f04da5c1560d6c38d2bcf" id="r_af57206b7a33f04da5c1560d6c38d2bcf"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af57206b7a33f04da5c1560d6c38d2bcf">Start</a> ()</td></tr>
+<tr class="memitem:ab11723f0be4ab770cef7d981c00f5652" id="r_ab11723f0be4ab770cef7d981c00f5652"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab11723f0be4ab770cef7d981c00f5652">StartTalk</a> ()</td></tr>
+<tr class="memitem:a883c13061f54d63ed1374f5df0bedc68" id="r_a883c13061f54d63ed1374f5df0bedc68"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a883c13061f54d63ed1374f5df0bedc68">StopTalk</a> ()</td></tr>
+<tr class="memitem:a67288b5c45d56a7cf3b694e3d0f9f936" id="r_a67288b5c45d56a7cf3b694e3d0f9f936"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a67288b5c45d56a7cf3b694e3d0f9f936">Update</a> ()</td></tr>
+<tr class="memitem:a57d63cf6ab4422817a298468952961d1" id="r_a57d63cf6ab4422817a298468952961d1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a57d63cf6ab4422817a298468952961d1">UpdateSpeedParameter</a> ()</td></tr>
+<tr class="memitem:a64893ebea4825ad51560bd1670b29005" id="r_a64893ebea4825ad51560bd1670b29005"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a64893ebea4825ad51560bd1670b29005">ValidateAnimator</a> ()</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Attributs privés</h2></td></tr>
+<tr class="memitem:aa313cbbc79f883e786acde9d71824b6b" id="r_aa313cbbc79f883e786acde9d71824b6b"><td class="memItemLeft"><a class="el" href="_list_enum_8cs.html#a767b19fe14a99bcfe068064718cf7cd1">NpcCategory</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa313cbbc79f883e786acde9d71824b6b">appliedCategory</a> = <a class="el" href="_list_enum_8cs.html#a767b19fe14a99bcfe068064718cf7cd1a12420e41fbf50ec0d4e9cdaeb151569a">NpcCategory.ManYoung</a></td></tr>
+<tr class="memitem:aba5742cada1c0cd0b09fabc79292ed57" id="r_aba5742cada1c0cd0b09fabc79292ed57"><td class="memItemLeft"><a class="el" href="_list_enum_8cs.html#a767b19fe14a99bcfe068064718cf7cd1">NpcCategory</a>&#160;</td><td class="memItemRight"><a class="el" href="#aba5742cada1c0cd0b09fabc79292ed57">category</a> = <a class="el" href="_list_enum_8cs.html#a767b19fe14a99bcfe068064718cf7cd1a12420e41fbf50ec0d4e9cdaeb151569a">NpcCategory.ManYoung</a></td></tr>
+<tr class="memitem:a6e823984ed3bbfded749060bf1a6744e" id="r_a6e823984ed3bbfded749060bf1a6744e"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a6e823984ed3bbfded749060bf1a6744e">hasUpperLayer</a></td></tr>
+<tr class="memitem:affcfb55c8fdf2b083a91d1848e646acc" id="r_affcfb55c8fdf2b083a91d1848e646acc"><td class="memItemLeft">HashSet&lt; string &gt;&#160;</td><td class="memItemRight"><a class="el" href="#affcfb55c8fdf2b083a91d1848e646acc">MyAnimParameters</a> = new()</td></tr>
+<tr class="memitem:a0283102d19f538c4410bb727b466cdcd" id="r_a0283102d19f538c4410bb727b466cdcd"><td class="memItemLeft">string&#160;</td><td class="memItemRight"><a class="el" href="#a0283102d19f538c4410bb727b466cdcd">npcName</a></td></tr>
+<tr class="memitem:a932ea79cc9116895af9bc9bf6973fdf8" id="r_a932ea79cc9116895af9bc9bf6973fdf8"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a932ea79cc9116895af9bc9bf6973fdf8">placeRadius</a> = 10</td></tr>
+<tr class="memitem:a4eebf037de1f292f210c06158ca47878" id="r_a4eebf037de1f292f210c06158ca47878"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a4eebf037de1f292f210c06158ca47878">runSpeed</a> = 5f</td></tr>
+<tr class="memitem:a5f65a632b8e6f5a13bab9882800b4bf1" id="r_a5f65a632b8e6f5a13bab9882800b4bf1"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a5f65a632b8e6f5a13bab9882800b4bf1">walkSpeed</a> = 1.5f</td></tr>
+<tr class="memitem:a004bb6032885e37ac43ce2afc0035725" id="r_a004bb6032885e37ac43ce2afc0035725"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a004bb6032885e37ac43ce2afc0035725">wanderRadius</a> = 12</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-static-attribs" class="groupheader"><a id="pri-static-attribs" name="pri-static-attribs"></a>
+Attributs privés statiques</h2></td></tr>
+<tr class="memitem:a307d257d5093a5f2757b136be45c3dcf" id="r_a307d257d5093a5f2757b136be45c3dcf"><td class="memItemLeft">static readonly int&#160;</td><td class="memItemRight"><a class="el" href="#a307d257d5093a5f2757b136be45c3dcf">ActivityHash</a> = Animator.StringToHash(&quot;Activity&quot;)</td></tr>
+<tr class="memitem:ab264d66d232e77ca19ec29e0fa77138c" id="r_ab264d66d232e77ca19ec29e0fa77138c"><td class="memItemLeft">static readonly int&#160;</td><td class="memItemRight"><a class="el" href="#ab264d66d232e77ca19ec29e0fa77138c">BowHash</a> = Animator.StringToHash(&quot;Bow&quot;)</td></tr>
+<tr class="memitem:a3d5427bf67e14edf666d2e8472e43345" id="r_a3d5427bf67e14edf666d2e8472e43345"><td class="memItemLeft">static readonly int&#160;</td><td class="memItemRight"><a class="el" href="#a3d5427bf67e14edf666d2e8472e43345">DeadHash</a> = Animator.StringToHash(&quot;Dead&quot;)</td></tr>
+<tr class="memitem:aad9e05c60fad5f594f4c7a080c2cd516" id="r_aad9e05c60fad5f594f4c7a080c2cd516"><td class="memItemLeft">static readonly int&#160;</td><td class="memItemRight"><a class="el" href="#aad9e05c60fad5f594f4c7a080c2cd516">FidgetHash</a> = Animator.StringToHash(&quot;Fidget&quot;)</td></tr>
+<tr class="memitem:a8b40509d5d03a30ebb668f7ed31d78ff" id="r_a8b40509d5d03a30ebb668f7ed31d78ff"><td class="memItemLeft">static readonly int&#160;</td><td class="memItemRight"><a class="el" href="#a8b40509d5d03a30ebb668f7ed31d78ff">GreetHash</a> = Animator.StringToHash(&quot;Greet&quot;)</td></tr>
+<tr class="memitem:a2a4c4c06de11f7937adf349c0ef7c036" id="r_a2a4c4c06de11f7937adf349c0ef7c036"><td class="memItemLeft">static readonly int&#160;</td><td class="memItemRight"><a class="el" href="#a2a4c4c06de11f7937adf349c0ef7c036">HitHash</a> = Animator.StringToHash(&quot;Hit&quot;)</td></tr>
+<tr class="memitem:a80fc52dd361f6e4bc5c5304afa73d053" id="r_a80fc52dd361f6e4bc5c5304afa73d053"><td class="memItemLeft">static readonly int&#160;</td><td class="memItemRight"><a class="el" href="#a80fc52dd361f6e4bc5c5304afa73d053">PanicHash</a> = Animator.StringToHash(&quot;Panic&quot;)</td></tr>
+<tr class="memitem:ab9291989bfcfc0293e30ae2954acfb33" id="r_ab9291989bfcfc0293e30ae2954acfb33"><td class="memItemLeft">static readonly string[]&#160;</td><td class="memItemRight"><a class="el" href="#ab9291989bfcfc0293e30ae2954acfb33">RequiredParams</a></td></tr>
+<tr class="memitem:ac413cb66bc32228f68dcf41982019dad" id="r_ac413cb66bc32228f68dcf41982019dad"><td class="memItemLeft">static readonly int&#160;</td><td class="memItemRight"><a class="el" href="#ac413cb66bc32228f68dcf41982019dad">SpeedHash</a> = Animator.StringToHash(&quot;Speed&quot;)</td></tr>
+<tr class="memitem:afb4e22f6e421affee439d81f8a0d11e3" id="r_afb4e22f6e421affee439d81f8a0d11e3"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="#afb4e22f6e421affee439d81f8a0d11e3">UpperLayerIndex</a> = 1</td></tr>
+</table>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentation des fonctions membres</h2>
+<a id="a85057fb3e8a3c581229963862bea30c0" name="a85057fb3e8a3c581229963862bea30c0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a85057fb3e8a3c581229963862bea30c0">&#9670;&#160;</a></span>AgentHasArrived()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool NpcSystemMgr.AgentHasArrived </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#af6d59097801c77e12ddbcfdefde53e63">Agent</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="class_npc_move_state.html#a80a84748cc4e6cadaea847f1ed33ed12">NpcMoveState.UpdateState()</a>.</p>
+
+</div>
+</div>
+<a id="a94aac7a98d01dfd9e415b7533a51030c" name="a94aac7a98d01dfd9e415b7533a51030c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a94aac7a98d01dfd9e415b7533a51030c">&#9670;&#160;</a></span>ApplyCategoryPreset()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.ApplyCategoryPreset </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#aba5742cada1c0cd0b09fabc79292ed57">category</a>, <a class="el" href="#a4eebf037de1f292f210c06158ca47878">runSpeed</a>, et <a class="el" href="#a5f65a632b8e6f5a13bab9882800b4bf1">walkSpeed</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="#a94f9114101296fb4935c96f35d5a2fed">OnValidate()</a>, et <a class="el" href="#a2fcf942e5ec83651d0aaf103b399fd8f">Reset()</a>.</p>
+
+</div>
+</div>
+<a id="a698ae93468393e3f70f715be04de0ce2" name="a698ae93468393e3f70f715be04de0ce2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a698ae93468393e3f70f715be04de0ce2">&#9670;&#160;</a></span>Awake()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.Awake </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#af6d59097801c77e12ddbcfdefde53e63">Agent</a>, et <a class="el" href="#a808efef1aa4c4209b0cee3039e666652">Anim</a>.</p>
+
+</div>
+</div>
+<a id="a4b09655de0b56a08ec878495ca0c6557" name="a4b09655de0b56a08ec878495ca0c6557"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4b09655de0b56a08ec878495ca0c6557">&#9670;&#160;</a></span>Bow()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.Bow </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#a896bd30c1ee3f58678dd3ff9ce438ff5">CurrentState</a>, et <a class="el" href="class_npc_state.html#a5b42cdd0fdf19c51d8a81661a7a05739">NpcState.OnBow()</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="class_npc_player_sensor.html#a30b3b5a6be69eb8ae979af0e2dd63cf5">NpcPlayerSensor.GreetOrBow()</a>.</p>
+
+</div>
+</div>
+<a id="a170265d758324d22301a8b1c97a992d8" name="a170265d758324d22301a8b1c97a992d8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a170265d758324d22301a8b1c97a992d8">&#9670;&#160;</a></span>CancelFidget()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.CancelFidget </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#a808efef1aa4c4209b0cee3039e666652">Anim</a>, et <a class="el" href="#aad9e05c60fad5f594f4c7a080c2cd516">FidgetHash</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="class_npc_idle_state.html#af9ac66c772aff044c7400cf533411453">NpcIdleState.UpdateState()</a>.</p>
+
+</div>
+</div>
+<a id="aa6bfcf6a806840ecdcf0d0023686a877" name="aa6bfcf6a806840ecdcf0d0023686a877"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa6bfcf6a806840ecdcf0d0023686a877">&#9670;&#160;</a></span>DetectCategoryFromName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.DetectCategoryFromName </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#aba5742cada1c0cd0b09fabc79292ed57">category</a>, et <a class="el" href="#a0283102d19f538c4410bb727b466cdcd">npcName</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="#a94f9114101296fb4935c96f35d5a2fed">OnValidate()</a>, <a class="el" href="#a2fcf942e5ec83651d0aaf103b399fd8f">Reset()</a>, et <a class="el" href="#af57206b7a33f04da5c1560d6c38d2bcf">Start()</a>.</p>
+
+</div>
+</div>
+<a id="abd3652cd2d60fdb4d37c422fe93f8bd7" name="abd3652cd2d60fdb4d37c422fe93f8bd7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abd3652cd2d60fdb4d37c422fe93f8bd7">&#9670;&#160;</a></span>Die()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.Die </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#a896bd30c1ee3f58678dd3ff9ce438ff5">CurrentState</a>, et <a class="el" href="class_npc_state.html#a7be4fd2e07617449e8ac2217d0573188">NpcState.OnDie()</a>.</p>
+
+</div>
+</div>
+<a id="a56f3caaf746852f8ec9f8e9b0ebee671" name="a56f3caaf746852f8ec9f8e9b0ebee671"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a56f3caaf746852f8ec9f8e9b0ebee671">&#9670;&#160;</a></span>GetActivityState()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_npc_state.html">NpcState</a> NpcSystemMgr.GetActivityState </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="_list_enum_8cs.html#a9f220fe73fffb59e32f4e5d946ba8db3">NpcActivity</a></td>          <td class="paramname"><span class="paramname"><em>activity</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#a0aef2bd5752934aa027e5c7de1deb913">idle</a>, <a class="el" href="#a348b60aa913d611e75aebd219a323ec6">pray</a>, <a class="el" href="#a1737b6d513d5cdeaf6f94bb4d1987a72">sit</a>, <a class="el" href="#ae02c592d280c19eb1bf1ecbe317619a3">sleep</a>, <a class="el" href="#ab3e76ef19a182cfddd5c7280e221b8f6">talk</a>, et <a class="el" href="#a3a51052d5f5164a1fcd45356f5bb577d">work</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="class_npc_activity_state.html#a2a69bf4159c81ca8fb779d8692ab0ec3">NpcActivityState.OnActivity()</a>, <a class="el" href="class_npc_idle_state.html#a2e533903f6183cdb2606ebe1a2ad0ee1">NpcIdleState.OnActivity()</a>, et <a class="el" href="class_npc_move_state.html#a7ecc95e29ad0acf1969358de6de3ebf1">NpcMoveState.OnActivity()</a>.</p>
+
+</div>
+</div>
+<a id="a39d3e07ac592f46d8b12268af1989086" name="a39d3e07ac592f46d8b12268af1989086"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a39d3e07ac592f46d8b12268af1989086">&#9670;&#160;</a></span>GetAnimatorParameters()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.GetAnimatorParameters </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#a808efef1aa4c4209b0cee3039e666652">Anim</a>, et <a class="el" href="#affcfb55c8fdf2b083a91d1848e646acc">MyAnimParameters</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="#af57206b7a33f04da5c1560d6c38d2bcf">Start()</a>.</p>
+
+</div>
+</div>
+<a id="a245ce8880c3a4e637b8a15160e0bbf6a" name="a245ce8880c3a4e637b8a15160e0bbf6a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a245ce8880c3a4e637b8a15160e0bbf6a">&#9670;&#160;</a></span>Greet()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.Greet </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#a896bd30c1ee3f58678dd3ff9ce438ff5">CurrentState</a>, et <a class="el" href="class_npc_state.html#ab46a56dd4f5f542cc2288c103a02dfa8">NpcState.OnGreet()</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="class_npc_player_sensor.html#a30b3b5a6be69eb8ae979af0e2dd63cf5">NpcPlayerSensor.GreetOrBow()</a>.</p>
+
+</div>
+</div>
+<a id="a205c1b031f73fc90e674cd9faf4636c0" name="a205c1b031f73fc90e674cd9faf4636c0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a205c1b031f73fc90e674cd9faf4636c0">&#9670;&#160;</a></span>HasParameter()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool NpcSystemMgr.HasParameter </td>
+          <td>(</td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>p</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#affcfb55c8fdf2b083a91d1848e646acc">MyAnimParameters</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="#a64893ebea4825ad51560bd1670b29005">ValidateAnimator()</a>.</p>
+
+</div>
+</div>
+<a id="a691a04c4db29c29bad47383d8f2dff78" name="a691a04c4db29c29bad47383d8f2dff78"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a691a04c4db29c29bad47383d8f2dff78">&#9670;&#160;</a></span>Hit()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.Hit </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#a896bd30c1ee3f58678dd3ff9ce438ff5">CurrentState</a>, et <a class="el" href="class_npc_state.html#a0e52e6139967901daaa358614d6817e9">NpcState.OnHit()</a>.</p>
+
+</div>
+</div>
+<a id="acddb9ab83d0de0a38b487c6f2e84d9ef" name="acddb9ab83d0de0a38b487c6f2e84d9ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acddb9ab83d0de0a38b487c6f2e84d9ef">&#9670;&#160;</a></span>Initialize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.Initialize </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_npc_state.html">NpcState</a></td>          <td class="paramname"><span class="paramname"><em>state</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#a896bd30c1ee3f58678dd3ff9ce438ff5">CurrentState</a>, <a class="el" href="class_npc_state.html#a15ee24f2a5b2a9c56fc0da82a529eba2">NpcState.EnterState()</a>, et <a class="el" href="#a7938c47dee81106191b627f39d6edcc3">stateChange</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="#af57206b7a33f04da5c1560d6c38d2bcf">Start()</a>.</p>
+
+</div>
+</div>
+<a id="a48ec28c2b8792b54f27ec6cc16f76df0" name="a48ec28c2b8792b54f27ec6cc16f76df0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a48ec28c2b8792b54f27ec6cc16f76df0">&#9670;&#160;</a></span>MoveAgentTo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool NpcSystemMgr.MoveAgentTo </td>
+          <td>(</td>
+          <td class="paramtype">Vector3</td>          <td class="paramname"><span class="paramname"><em>target</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#af6d59097801c77e12ddbcfdefde53e63">Agent</a>, et <a class="el" href="#a57dbbbc6f06aff80d92fdff4f09686d2">hit</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="class_npc_move_state.html#a62ceeb2ecbd0efacfa2307414f3a4c3d">NpcMoveState.EnterState()</a>, <a class="el" href="class_npc_move_state.html#a4970f7b28630b28e3952ead1008628fc">NpcMoveState.OnMoveTo()</a>, et <a class="el" href="class_npc_panic_state.html#a47e496de658f99c8324e9be288ec2639">NpcPanicState.OnMoveTo()</a>.</p>
+
+</div>
+</div>
+<a id="ae1f56e0d66d36bbc4a8b748678bea67b" name="ae1f56e0d66d36bbc4a8b748678bea67b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae1f56e0d66d36bbc4a8b748678bea67b">&#9670;&#160;</a></span>MoveTo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.MoveTo </td>
+          <td>(</td>
+          <td class="paramtype">Vector3</td>          <td class="paramname"><span class="paramname"><em>destination</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#a896bd30c1ee3f58678dd3ff9ce438ff5">CurrentState</a>, et <a class="el" href="class_npc_state.html#a1f6f710be914aa93dc527e1310487d27">NpcState.OnMoveTo()</a>.</p>
+
+</div>
+</div>
+<a id="a1b81d7fd25596d103f6f804dff9c84d9" name="a1b81d7fd25596d103f6f804dff9c84d9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1b81d7fd25596d103f6f804dff9c84d9">&#9670;&#160;</a></span>NotifyArrived()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.NotifyArrived </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#a73d73cdea6671c22ba79424c27b068f6">arrived</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="class_npc_move_state.html#a80a84748cc4e6cadaea847f1ed33ed12">NpcMoveState.UpdateState()</a>.</p>
+
+</div>
+</div>
+<a id="a8a741826ec7fa40758576bf17e2281f8" name="a8a741826ec7fa40758576bf17e2281f8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8a741826ec7fa40758576bf17e2281f8">&#9670;&#160;</a></span>OnDrawGizmosSelected()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.OnDrawGizmosSelected </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#a4f515e776dcd06a0ce9caa2b2fe26dfd">HomePosition</a>, et <a class="el" href="#a004bb6032885e37ac43ce2afc0035725">wanderRadius</a>.</p>
+
+</div>
+</div>
+<a id="a94f9114101296fb4935c96f35d5a2fed" name="a94f9114101296fb4935c96f35d5a2fed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a94f9114101296fb4935c96f35d5a2fed">&#9670;&#160;</a></span>OnValidate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.OnValidate </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#aa313cbbc79f883e786acde9d71824b6b">appliedCategory</a>, <a class="el" href="#a94aac7a98d01dfd9e415b7533a51030c">ApplyCategoryPreset()</a>, <a class="el" href="#aba5742cada1c0cd0b09fabc79292ed57">category</a>, <a class="el" href="#aa6bfcf6a806840ecdcf0d0023686a877">DetectCategoryFromName()</a>, <a class="el" href="#a7b7e7ba838998322be31b443930bce17">fidgetDelay</a>, <a class="el" href="#a28bbc8e6efec33386e71f10740f8c7af">hitRecoverTime</a>, <a class="el" href="#a932ea79cc9116895af9bc9bf6973fdf8">placeRadius</a>, <a class="el" href="#a4eebf037de1f292f210c06158ca47878">runSpeed</a>, <a class="el" href="#a6066ab538b3515e20ebf13b2c498cbb2">stuckTimeout</a>, <a class="el" href="#a5f65a632b8e6f5a13bab9882800b4bf1">walkSpeed</a>, <a class="el" href="#acf5096028ba6a0ae321ed07cf78a5c5e">wanderPause</a>, et <a class="el" href="#a004bb6032885e37ac43ce2afc0035725">wanderRadius</a>.</p>
+
+</div>
+</div>
+<a id="a9d51f821d2840ac1ed79b2fb30fef0a4" name="a9d51f821d2840ac1ed79b2fb30fef0a4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9d51f821d2840ac1ed79b2fb30fef0a4">&#9670;&#160;</a></span>PauseAgent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.PauseAgent </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#af6d59097801c77e12ddbcfdefde53e63">Agent</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="class_npc_hit_state.html#a29fd2d6606256e4c565ca45e4de5ae30">NpcHitState.Begin()</a>.</p>
+
+</div>
+</div>
+<a id="a4d7eb051543011505b46303f069656cc" name="a4d7eb051543011505b46303f069656cc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4d7eb051543011505b46303f069656cc">&#9670;&#160;</a></span>PlaceOnNavMesh()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool NpcSystemMgr.PlaceOnNavMesh </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#af6d59097801c77e12ddbcfdefde53e63">Agent</a>, <a class="el" href="#a57dbbbc6f06aff80d92fdff4f09686d2">hit</a>, et <a class="el" href="#a932ea79cc9116895af9bc9bf6973fdf8">placeRadius</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="#af57206b7a33f04da5c1560d6c38d2bcf">Start()</a>.</p>
+
+</div>
+</div>
+<a id="a2fcf942e5ec83651d0aaf103b399fd8f" name="a2fcf942e5ec83651d0aaf103b399fd8f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2fcf942e5ec83651d0aaf103b399fd8f">&#9670;&#160;</a></span>Reset()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.Reset </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#aa313cbbc79f883e786acde9d71824b6b">appliedCategory</a>, <a class="el" href="#a94aac7a98d01dfd9e415b7533a51030c">ApplyCategoryPreset()</a>, <a class="el" href="#aba5742cada1c0cd0b09fabc79292ed57">category</a>, et <a class="el" href="#aa6bfcf6a806840ecdcf0d0023686a877">DetectCategoryFromName()</a>.</p>
+
+</div>
+</div>
+<a id="a710d55f320b3afd98151302bca147225" name="a710d55f320b3afd98151302bca147225"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a710d55f320b3afd98151302bca147225">&#9670;&#160;</a></span>ResetTrigger()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.ResetTrigger </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#a808efef1aa4c4209b0cee3039e666652">Anim</a>, <a class="el" href="#ab264d66d232e77ca19ec29e0fa77138c">BowHash</a>, <a class="el" href="#aad9e05c60fad5f594f4c7a080c2cd516">FidgetHash</a>, <a class="el" href="#a8b40509d5d03a30ebb668f7ed31d78ff">GreetHash</a>, et <a class="el" href="#a2a4c4c06de11f7937adf349c0ef7c036">HitHash</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="class_npc_dead_state.html#a2ad21afb068027343bd3385fd5ba22a8">NpcDeadState.EnterState()</a>.</p>
+
+</div>
+</div>
+<a id="a64c693034e5c6ec18864c4376b157d0f" name="a64c693034e5c6ec18864c4376b157d0f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a64c693034e5c6ec18864c4376b157d0f">&#9670;&#160;</a></span>ResumeAgent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.ResumeAgent </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#af6d59097801c77e12ddbcfdefde53e63">Agent</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="class_npc_idle_state.html#a5b9e9bfc491d79d09e9a686c54125f15">NpcIdleState.EnterState()</a>, <a class="el" href="class_npc_move_state.html#a62ceeb2ecbd0efacfa2307414f3a4c3d">NpcMoveState.EnterState()</a>, <a class="el" href="class_npc_panic_state.html#ae21dc192f3316e5742f7badc073ab458">NpcPanicState.EnterState()</a>, <a class="el" href="class_npc_activity_state.html#a16a217d1b76768f609742133e1ca2441">NpcActivityState.ExitState()</a>, et <a class="el" href="class_npc_hit_state.html#a4f3a7de2235f40a1cf83f3ea8891d9ef">NpcHitState.ExitState()</a>.</p>
+
+</div>
+</div>
+<a id="a8125d30da2e0baebfcb1565f3a7d2498" name="a8125d30da2e0baebfcb1565f3a7d2498"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8125d30da2e0baebfcb1565f3a7d2498">&#9670;&#160;</a></span>ReturnToLocomotion()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.ReturnToLocomotion </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#a808efef1aa4c4209b0cee3039e666652">Anim</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="class_npc_dead_state.html#ab20a592b9cd6c02f292ff34039177244">NpcDeadState.ExitState()</a>.</p>
+
+</div>
+</div>
+<a id="a9ce66645af0a7789fcefaf0554da6175" name="a9ce66645af0a7789fcefaf0554da6175"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9ce66645af0a7789fcefaf0554da6175">&#9670;&#160;</a></span>Revive()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.Revive </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#a896bd30c1ee3f58678dd3ff9ce438ff5">CurrentState</a>, et <a class="el" href="class_npc_state.html#abe11ed69158d5a8baf2833ea580838f5">NpcState.OnRevive()</a>.</p>
+
+</div>
+</div>
+<a id="af9dfb6674d9aac0d49e02eb4ef7fc23f" name="af9dfb6674d9aac0d49e02eb4ef7fc23f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af9dfb6674d9aac0d49e02eb4ef7fc23f">&#9670;&#160;</a></span>SetActivity()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.SetActivity </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="_list_enum_8cs.html#a9f220fe73fffb59e32f4e5d946ba8db3">NpcActivity</a></td>          <td class="paramname"><span class="paramname"><em>activity</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#a896bd30c1ee3f58678dd3ff9ce438ff5">CurrentState</a>, et <a class="el" href="class_npc_state.html#a008e51503f449a3e7c8dfc83aa406cf7">NpcState.OnActivity()</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="#ab11723f0be4ab770cef7d981c00f5652">StartTalk()</a>, et <a class="el" href="#a883c13061f54d63ed1374f5df0bedc68">StopTalk()</a>.</p>
+
+</div>
+</div>
+<a id="a0ab9f26422489b1d64db8a65fcec4782" name="a0ab9f26422489b1d64db8a65fcec4782"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0ab9f26422489b1d64db8a65fcec4782">&#9670;&#160;</a></span>SetActivityParameter()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.SetActivityParameter </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="_list_enum_8cs.html#a9f220fe73fffb59e32f4e5d946ba8db3">NpcActivity</a></td>          <td class="paramname"><span class="paramname"><em>activity</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#a307d257d5093a5f2757b136be45c3dcf">ActivityHash</a>, et <a class="el" href="#a808efef1aa4c4209b0cee3039e666652">Anim</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="class_npc_activity_state.html#a5d7bf70fc6742708819b05779628abe6">NpcActivityState.EnterState()</a>, <a class="el" href="class_npc_idle_state.html#a5b9e9bfc491d79d09e9a686c54125f15">NpcIdleState.EnterState()</a>, <a class="el" href="class_npc_move_state.html#a62ceeb2ecbd0efacfa2307414f3a4c3d">NpcMoveState.EnterState()</a>, et <a class="el" href="class_npc_dead_state.html#ab20a592b9cd6c02f292ff34039177244">NpcDeadState.ExitState()</a>.</p>
+
+</div>
+</div>
+<a id="a629fbfdefcf17abcd8d2b38f18b59552" name="a629fbfdefcf17abcd8d2b38f18b59552"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a629fbfdefcf17abcd8d2b38f18b59552">&#9670;&#160;</a></span>SetDeadParameter()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.SetDeadParameter </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#a808efef1aa4c4209b0cee3039e666652">Anim</a>, et <a class="el" href="#a3d5427bf67e14edf666d2e8472e43345">DeadHash</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="class_npc_dead_state.html#a2ad21afb068027343bd3385fd5ba22a8">NpcDeadState.EnterState()</a>, et <a class="el" href="class_npc_dead_state.html#ab20a592b9cd6c02f292ff34039177244">NpcDeadState.ExitState()</a>.</p>
+
+</div>
+</div>
+<a id="aa8414bdd748e76010dfab7cf82683f8f" name="aa8414bdd748e76010dfab7cf82683f8f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa8414bdd748e76010dfab7cf82683f8f">&#9670;&#160;</a></span>SetPanic()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.SetPanic </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>panic</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#a896bd30c1ee3f58678dd3ff9ce438ff5">CurrentState</a>, <a class="el" href="class_npc_state.html#a90da493d125f2de9f31097e7765fa606">NpcState.OnPanic()</a>, et <a class="el" href="#a0ab2310336eb4b4383f5ca407b30dd1a">panic</a>.</p>
+
+</div>
+</div>
+<a id="a386ce3a365b16b0dfb72e276b8397d82" name="a386ce3a365b16b0dfb72e276b8397d82"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a386ce3a365b16b0dfb72e276b8397d82">&#9670;&#160;</a></span>SetPanicParameter()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.SetPanicParameter </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#a808efef1aa4c4209b0cee3039e666652">Anim</a>, et <a class="el" href="#a80fc52dd361f6e4bc5c5304afa73d053">PanicHash</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="class_npc_panic_state.html#ae21dc192f3316e5742f7badc073ab458">NpcPanicState.EnterState()</a>, <a class="el" href="class_npc_dead_state.html#ab20a592b9cd6c02f292ff34039177244">NpcDeadState.ExitState()</a>, et <a class="el" href="class_npc_panic_state.html#a145a537b5c250815975532a00c50d3af">NpcPanicState.ExitState()</a>.</p>
+
+</div>
+</div>
+<a id="a95170b39406dfdb4d77aae0735ed4349" name="a95170b39406dfdb4d77aae0735ed4349"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a95170b39406dfdb4d77aae0735ed4349">&#9670;&#160;</a></span>SetUpperLayerWeight()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.SetUpperLayerWeight </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>weight</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#a808efef1aa4c4209b0cee3039e666652">Anim</a>, <a class="el" href="#a6e823984ed3bbfded749060bf1a6744e">hasUpperLayer</a>, et <a class="el" href="#afb4e22f6e421affee439d81f8a0d11e3">UpperLayerIndex</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="class_npc_dead_state.html#a2ad21afb068027343bd3385fd5ba22a8">NpcDeadState.EnterState()</a>, et <a class="el" href="class_npc_dead_state.html#ab20a592b9cd6c02f292ff34039177244">NpcDeadState.ExitState()</a>.</p>
+
+</div>
+</div>
+<a id="af57206b7a33f04da5c1560d6c38d2bcf" name="af57206b7a33f04da5c1560d6c38d2bcf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af57206b7a33f04da5c1560d6c38d2bcf">&#9670;&#160;</a></span>Start()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.Start </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#a896bd30c1ee3f58678dd3ff9ce438ff5">CurrentState</a>, <a class="el" href="#aa0c975aecfa45f0befaaf34eee83aa1f">Destination</a>, <a class="el" href="#aa6bfcf6a806840ecdcf0d0023686a877">DetectCategoryFromName()</a>, <a class="el" href="#a39d3e07ac592f46d8b12268af1989086">GetAnimatorParameters()</a>, <a class="el" href="#a6e823984ed3bbfded749060bf1a6744e">hasUpperLayer</a>, <a class="el" href="#a4f515e776dcd06a0ce9caa2b2fe26dfd">HomePosition</a>, <a class="el" href="#a0aef2bd5752934aa027e5c7de1deb913">idle</a>, <a class="el" href="#acddb9ab83d0de0a38b487c6f2e84d9ef">Initialize()</a>, <a class="el" href="#a0283102d19f538c4410bb727b466cdcd">npcName</a>, <a class="el" href="#a4d7eb051543011505b46303f069656cc">PlaceOnNavMesh()</a>, <a class="el" href="#afb4e22f6e421affee439d81f8a0d11e3">UpperLayerIndex</a>, <a class="el" href="#aa325c24f0f50ebce33f447f10ce962ff">UseWalkSpeed()</a>, et <a class="el" href="#a64893ebea4825ad51560bd1670b29005">ValidateAnimator()</a>.</p>
+
+</div>
+</div>
+<a id="ab11723f0be4ab770cef7d981c00f5652" name="ab11723f0be4ab770cef7d981c00f5652"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab11723f0be4ab770cef7d981c00f5652">&#9670;&#160;</a></span>StartTalk()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.StartTalk </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#af9dfb6674d9aac0d49e02eb4ef7fc23f">SetActivity()</a>.</p>
+
+</div>
+</div>
+<a id="a38a928deb2e77d39f8f17fa4dea7fb8d" name="a38a928deb2e77d39f8f17fa4dea7fb8d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a38a928deb2e77d39f8f17fa4dea7fb8d">&#9670;&#160;</a></span>StopAgent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.StopAgent </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#af6d59097801c77e12ddbcfdefde53e63">Agent</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="class_npc_activity_state.html#a5d7bf70fc6742708819b05779628abe6">NpcActivityState.EnterState()</a>, <a class="el" href="class_npc_dead_state.html#a2ad21afb068027343bd3385fd5ba22a8">NpcDeadState.EnterState()</a>, et <a class="el" href="class_npc_idle_state.html#a5b9e9bfc491d79d09e9a686c54125f15">NpcIdleState.EnterState()</a>.</p>
+
+</div>
+</div>
+<a id="a883c13061f54d63ed1374f5df0bedc68" name="a883c13061f54d63ed1374f5df0bedc68"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a883c13061f54d63ed1374f5df0bedc68">&#9670;&#160;</a></span>StopTalk()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.StopTalk </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#a57610a8e35418a7c0f1187d8ee8690d8">CurrentActivity</a>, et <a class="el" href="#af9dfb6674d9aac0d49e02eb4ef7fc23f">SetActivity()</a>.</p>
+
+</div>
+</div>
+<a id="a6c1e87f2340870397a3b6dfd36cb990d" name="a6c1e87f2340870397a3b6dfd36cb990d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6c1e87f2340870397a3b6dfd36cb990d">&#9670;&#160;</a></span>TransitionTo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.TransitionTo </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_npc_state.html">NpcState</a></td>          <td class="paramname"><span class="paramname"><em>nextState</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#a896bd30c1ee3f58678dd3ff9ce438ff5">CurrentState</a>, <a class="el" href="class_npc_state.html#a15ee24f2a5b2a9c56fc0da82a529eba2">NpcState.EnterState()</a>, <a class="el" href="class_npc_state.html#ae39a706420228eb53ab7ca6fc970a5ef">NpcState.ExitState()</a>, et <a class="el" href="#a7938c47dee81106191b627f39d6edcc3">stateChange</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="class_npc_activity_state.html#a2a69bf4159c81ca8fb779d8692ab0ec3">NpcActivityState.OnActivity()</a>, <a class="el" href="class_npc_idle_state.html#a2e533903f6183cdb2606ebe1a2ad0ee1">NpcIdleState.OnActivity()</a>, <a class="el" href="class_npc_move_state.html#a7ecc95e29ad0acf1969358de6de3ebf1">NpcMoveState.OnActivity()</a>, <a class="el" href="class_npc_state.html#a7be4fd2e07617449e8ac2217d0573188">NpcState.OnDie()</a>, <a class="el" href="class_npc_activity_state.html#a74af83fda281a353c8f2bf708aa5c26e">NpcActivityState.OnHit()</a>, <a class="el" href="class_npc_idle_state.html#a28c2c4055c52ac80ed3c943ecbd26646">NpcIdleState.OnHit()</a>, <a class="el" href="class_npc_move_state.html#abad23f382951d05707529d963466f1d9">NpcMoveState.OnHit()</a>, <a class="el" href="class_npc_panic_state.html#a9dbb1f4ad322008eba0c12e1aeba5e1e">NpcPanicState.OnHit()</a>, <a class="el" href="class_npc_activity_state.html#aaa83d6cda7601a4c3311ca182014070d">NpcActivityState.OnMoveTo()</a>, <a class="el" href="class_npc_idle_state.html#a5e383560e8adbf837d3bcf0dafc3c79d">NpcIdleState.OnMoveTo()</a>, <a class="el" href="class_npc_activity_state.html#a9d677da845c0c457b33e4da6f7bae561">NpcActivityState.OnPanic()</a>, <a class="el" href="class_npc_idle_state.html#a0b558cf90c5d45d046630af2b0b8c1c7">NpcIdleState.OnPanic()</a>, <a class="el" href="class_npc_move_state.html#a2ad1b18372d43881cf3048733b5383e3">NpcMoveState.OnPanic()</a>, <a class="el" href="class_npc_panic_state.html#afc213e56d08367e2eb9c46a1289538d0">NpcPanicState.OnPanic()</a>, <a class="el" href="class_npc_dead_state.html#ad0bfef36ed05a335847ac32947461847">NpcDeadState.OnRevive()</a>, <a class="el" href="class_npc_hit_state.html#a7480c94eab62b4d1cb4174094c10bb13">NpcHitState.UpdateState()</a>, <a class="el" href="class_npc_idle_state.html#af9ac66c772aff044c7400cf533411453">NpcIdleState.UpdateState()</a>, et <a class="el" href="class_npc_move_state.html#a80a84748cc4e6cadaea847f1ed33ed12">NpcMoveState.UpdateState()</a>.</p>
+
+</div>
+</div>
+<a id="a566f58f80f1d06b4cfabba979eb8f156" name="a566f58f80f1d06b4cfabba979eb8f156"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a566f58f80f1d06b4cfabba979eb8f156">&#9670;&#160;</a></span>TriggerBow()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.TriggerBow </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#a808efef1aa4c4209b0cee3039e666652">Anim</a>, et <a class="el" href="#ab264d66d232e77ca19ec29e0fa77138c">BowHash</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="class_npc_activity_state.html#a1bc7031d2940f36199b474fcfa68af51">NpcActivityState.OnBow()</a>, <a class="el" href="class_npc_idle_state.html#af826714a14fb85147b4ab42c634d7bfd">NpcIdleState.OnBow()</a>, et <a class="el" href="class_npc_move_state.html#a77827888ff6b3d35c564ca8ac245f1fb">NpcMoveState.OnBow()</a>.</p>
+
+</div>
+</div>
+<a id="a32d01428b4387038f3a89bbb57ec023d" name="a32d01428b4387038f3a89bbb57ec023d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a32d01428b4387038f3a89bbb57ec023d">&#9670;&#160;</a></span>TriggerFidget()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.TriggerFidget </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#a808efef1aa4c4209b0cee3039e666652">Anim</a>, et <a class="el" href="#aad9e05c60fad5f594f4c7a080c2cd516">FidgetHash</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="class_npc_idle_state.html#af9ac66c772aff044c7400cf533411453">NpcIdleState.UpdateState()</a>.</p>
+
+</div>
+</div>
+<a id="a67076cb9c90f11699ce4f777a4e18fae" name="a67076cb9c90f11699ce4f777a4e18fae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a67076cb9c90f11699ce4f777a4e18fae">&#9670;&#160;</a></span>TriggerGreet()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.TriggerGreet </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#a808efef1aa4c4209b0cee3039e666652">Anim</a>, et <a class="el" href="#a8b40509d5d03a30ebb668f7ed31d78ff">GreetHash</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="class_npc_activity_state.html#a8308c9806b6516f6421f30ebc16774d1">NpcActivityState.OnGreet()</a>, <a class="el" href="class_npc_idle_state.html#a1ce1d46a3a1a9c561f068a17fdb4d156">NpcIdleState.OnGreet()</a>, et <a class="el" href="class_npc_move_state.html#ae2afa09268b21abfedd05aeb03bdf07e">NpcMoveState.OnGreet()</a>.</p>
+
+</div>
+</div>
+<a id="a7ac4dde3b508edfe66606361334fac85" name="a7ac4dde3b508edfe66606361334fac85"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7ac4dde3b508edfe66606361334fac85">&#9670;&#160;</a></span>TriggerHit()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.TriggerHit </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#a808efef1aa4c4209b0cee3039e666652">Anim</a>, et <a class="el" href="#a2a4c4c06de11f7937adf349c0ef7c036">HitHash</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="class_npc_hit_state.html#a29fd2d6606256e4c565ca45e4de5ae30">NpcHitState.Begin()</a>.</p>
+
+</div>
+</div>
+<a id="aacf6cf82ecf8244ca72a4ac583cf38ba" name="aacf6cf82ecf8244ca72a4ac583cf38ba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aacf6cf82ecf8244ca72a4ac583cf38ba">&#9670;&#160;</a></span>TryGetRandomPoint()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool NpcSystemMgr.TryGetRandomPoint </td>
+          <td>(</td>
+          <td class="paramtype">out Vector3</td>          <td class="paramname"><span class="paramname"><em>point</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#a57dbbbc6f06aff80d92fdff4f09686d2">hit</a>, <a class="el" href="#a4f515e776dcd06a0ce9caa2b2fe26dfd">HomePosition</a>, et <a class="el" href="#a004bb6032885e37ac43ce2afc0035725">wanderRadius</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="class_npc_idle_state.html#af9ac66c772aff044c7400cf533411453">NpcIdleState.UpdateState()</a>.</p>
+
+</div>
+</div>
+<a id="a67288b5c45d56a7cf3b694e3d0f9f936" name="a67288b5c45d56a7cf3b694e3d0f9f936"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a67288b5c45d56a7cf3b694e3d0f9f936">&#9670;&#160;</a></span>Update()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.Update </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#a896bd30c1ee3f58678dd3ff9ce438ff5">CurrentState</a>, <a class="el" href="#ad04ff1c59736f9dd9b046454880f0178">IsDead</a>, <a class="el" href="#a57d63cf6ab4422817a298468952961d1">UpdateSpeedParameter()</a>, et <a class="el" href="class_npc_state.html#a94554b19d29a6611d611d60f342e3d3e">NpcState.UpdateState()</a>.</p>
+
+</div>
+</div>
+<a id="a57d63cf6ab4422817a298468952961d1" name="a57d63cf6ab4422817a298468952961d1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a57d63cf6ab4422817a298468952961d1">&#9670;&#160;</a></span>UpdateSpeedParameter()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.UpdateSpeedParameter </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#a808efef1aa4c4209b0cee3039e666652">Anim</a>, <a class="el" href="#a61339f3ef0a9de5619b6f37ee8bb4944">CurrentSpeed</a>, <a class="el" href="#a4eebf037de1f292f210c06158ca47878">runSpeed</a>, <a class="el" href="#ac413cb66bc32228f68dcf41982019dad">SpeedHash</a>, et <a class="el" href="#a5f65a632b8e6f5a13bab9882800b4bf1">walkSpeed</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="#a67288b5c45d56a7cf3b694e3d0f9f936">Update()</a>.</p>
+
+</div>
+</div>
+<a id="a1b288a2cb5004d941b359e8428bbf60e" name="a1b288a2cb5004d941b359e8428bbf60e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1b288a2cb5004d941b359e8428bbf60e">&#9670;&#160;</a></span>UseRunSpeed()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.UseRunSpeed </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#af6d59097801c77e12ddbcfdefde53e63">Agent</a>, et <a class="el" href="#a4eebf037de1f292f210c06158ca47878">runSpeed</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="class_npc_panic_state.html#ae21dc192f3316e5742f7badc073ab458">NpcPanicState.EnterState()</a>.</p>
+
+</div>
+</div>
+<a id="aa325c24f0f50ebce33f447f10ce962ff" name="aa325c24f0f50ebce33f447f10ce962ff"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa325c24f0f50ebce33f447f10ce962ff">&#9670;&#160;</a></span>UseWalkSpeed()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.UseWalkSpeed </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#af6d59097801c77e12ddbcfdefde53e63">Agent</a>, et <a class="el" href="#a5f65a632b8e6f5a13bab9882800b4bf1">walkSpeed</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="class_npc_idle_state.html#a5b9e9bfc491d79d09e9a686c54125f15">NpcIdleState.EnterState()</a>, <a class="el" href="class_npc_move_state.html#a62ceeb2ecbd0efacfa2307414f3a4c3d">NpcMoveState.EnterState()</a>, <a class="el" href="class_npc_dead_state.html#ab20a592b9cd6c02f292ff34039177244">NpcDeadState.ExitState()</a>, <a class="el" href="class_npc_panic_state.html#a145a537b5c250815975532a00c50d3af">NpcPanicState.ExitState()</a>, et <a class="el" href="#af57206b7a33f04da5c1560d6c38d2bcf">Start()</a>.</p>
+
+</div>
+</div>
+<a id="a64893ebea4825ad51560bd1670b29005" name="a64893ebea4825ad51560bd1670b29005"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a64893ebea4825ad51560bd1670b29005">&#9670;&#160;</a></span>ValidateAnimator()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcSystemMgr.ValidateAnimator </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#a808efef1aa4c4209b0cee3039e666652">Anim</a>, <a class="el" href="#a205c1b031f73fc90e674cd9faf4636c0">HasParameter()</a>, <a class="el" href="#a6e823984ed3bbfded749060bf1a6744e">hasUpperLayer</a>, et <a class="el" href="#ab9291989bfcfc0293e30ae2954acfb33">RequiredParams</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="#af57206b7a33f04da5c1560d6c38d2bcf">Start()</a>.</p>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Documentation des données membres</h2>
+<a id="a307d257d5093a5f2757b136be45c3dcf" name="a307d257d5093a5f2757b136be45c3dcf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a307d257d5093a5f2757b136be45c3dcf">&#9670;&#160;</a></span>ActivityHash</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">readonly int NpcSystemMgr.ActivityHash = Animator.StringToHash(&quot;Activity&quot;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a0ab9f26422489b1d64db8a65fcec4782">SetActivityParameter()</a>.</p>
+
+</div>
+</div>
+<a id="aa313cbbc79f883e786acde9d71824b6b" name="aa313cbbc79f883e786acde9d71824b6b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa313cbbc79f883e786acde9d71824b6b">&#9670;&#160;</a></span>appliedCategory</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_list_enum_8cs.html#a767b19fe14a99bcfe068064718cf7cd1">NpcCategory</a> NpcSystemMgr.appliedCategory = <a class="el" href="_list_enum_8cs.html#a767b19fe14a99bcfe068064718cf7cd1a12420e41fbf50ec0d4e9cdaeb151569a">NpcCategory.ManYoung</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a94f9114101296fb4935c96f35d5a2fed">OnValidate()</a>, et <a class="el" href="#a2fcf942e5ec83651d0aaf103b399fd8f">Reset()</a>.</p>
+
+</div>
+</div>
+<a id="ab264d66d232e77ca19ec29e0fa77138c" name="ab264d66d232e77ca19ec29e0fa77138c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab264d66d232e77ca19ec29e0fa77138c">&#9670;&#160;</a></span>BowHash</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">readonly int NpcSystemMgr.BowHash = Animator.StringToHash(&quot;Bow&quot;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a710d55f320b3afd98151302bca147225">ResetTrigger()</a>, et <a class="el" href="#a566f58f80f1d06b4cfabba979eb8f156">TriggerBow()</a>.</p>
+
+</div>
+</div>
+<a id="aba5742cada1c0cd0b09fabc79292ed57" name="aba5742cada1c0cd0b09fabc79292ed57"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aba5742cada1c0cd0b09fabc79292ed57">&#9670;&#160;</a></span>category</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_list_enum_8cs.html#a767b19fe14a99bcfe068064718cf7cd1">NpcCategory</a> NpcSystemMgr.category = <a class="el" href="_list_enum_8cs.html#a767b19fe14a99bcfe068064718cf7cd1a12420e41fbf50ec0d4e9cdaeb151569a">NpcCategory.ManYoung</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a94aac7a98d01dfd9e415b7533a51030c">ApplyCategoryPreset()</a>, <a class="el" href="#aa6bfcf6a806840ecdcf0d0023686a877">DetectCategoryFromName()</a>, <a class="el" href="#a94f9114101296fb4935c96f35d5a2fed">OnValidate()</a>, et <a class="el" href="#a2fcf942e5ec83651d0aaf103b399fd8f">Reset()</a>.</p>
+
+</div>
+</div>
+<a id="a9875b07134c7bb4d0656dda78f5e9fc8" name="a9875b07134c7bb4d0656dda78f5e9fc8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9875b07134c7bb4d0656dda78f5e9fc8">&#9670;&#160;</a></span>dead</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">readonly <a class="el" href="class_npc_dead_state.html">NpcDeadState</a> NpcSystemMgr.dead = new()</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="class_npc_state.html#a7be4fd2e07617449e8ac2217d0573188">NpcState.OnDie()</a>.</p>
+
+</div>
+</div>
+<a id="a3d5427bf67e14edf666d2e8472e43345" name="a3d5427bf67e14edf666d2e8472e43345"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3d5427bf67e14edf666d2e8472e43345">&#9670;&#160;</a></span>DeadHash</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">readonly int NpcSystemMgr.DeadHash = Animator.StringToHash(&quot;Dead&quot;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a629fbfdefcf17abcd8d2b38f18b59552">SetDeadParameter()</a>.</p>
+
+</div>
+</div>
+<a id="a7b7e7ba838998322be31b443930bce17" name="a7b7e7ba838998322be31b443930bce17"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7b7e7ba838998322be31b443930bce17">&#9670;&#160;</a></span>fidgetDelay</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Vector2 NpcSystemMgr.fidgetDelay = new Vector2(8, 15)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a94f9114101296fb4935c96f35d5a2fed">OnValidate()</a>, et <a class="el" href="class_npc_idle_state.html#a779187e64dc7914fde4c65b7ff3b4538">NpcIdleState.ScheduleFidget()</a>.</p>
+
+</div>
+</div>
+<a id="aad9e05c60fad5f594f4c7a080c2cd516" name="aad9e05c60fad5f594f4c7a080c2cd516"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aad9e05c60fad5f594f4c7a080c2cd516">&#9670;&#160;</a></span>FidgetHash</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">readonly int NpcSystemMgr.FidgetHash = Animator.StringToHash(&quot;Fidget&quot;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a170265d758324d22301a8b1c97a992d8">CancelFidget()</a>, <a class="el" href="#a710d55f320b3afd98151302bca147225">ResetTrigger()</a>, et <a class="el" href="#a32d01428b4387038f3a89bbb57ec023d">TriggerFidget()</a>.</p>
+
+</div>
+</div>
+<a id="a8b40509d5d03a30ebb668f7ed31d78ff" name="a8b40509d5d03a30ebb668f7ed31d78ff"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8b40509d5d03a30ebb668f7ed31d78ff">&#9670;&#160;</a></span>GreetHash</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">readonly int NpcSystemMgr.GreetHash = Animator.StringToHash(&quot;Greet&quot;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a710d55f320b3afd98151302bca147225">ResetTrigger()</a>, et <a class="el" href="#a67076cb9c90f11699ce4f777a4e18fae">TriggerGreet()</a>.</p>
+
+</div>
+</div>
+<a id="a6e823984ed3bbfded749060bf1a6744e" name="a6e823984ed3bbfded749060bf1a6744e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6e823984ed3bbfded749060bf1a6744e">&#9670;&#160;</a></span>hasUpperLayer</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool NpcSystemMgr.hasUpperLayer</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a95170b39406dfdb4d77aae0735ed4349">SetUpperLayerWeight()</a>, <a class="el" href="#af57206b7a33f04da5c1560d6c38d2bcf">Start()</a>, et <a class="el" href="#a64893ebea4825ad51560bd1670b29005">ValidateAnimator()</a>.</p>
+
+</div>
+</div>
+<a id="a57dbbbc6f06aff80d92fdff4f09686d2" name="a57dbbbc6f06aff80d92fdff4f09686d2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a57dbbbc6f06aff80d92fdff4f09686d2">&#9670;&#160;</a></span>hit</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">readonly <a class="el" href="class_npc_hit_state.html">NpcHitState</a> NpcSystemMgr.hit = new()</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a48ec28c2b8792b54f27ec6cc16f76df0">MoveAgentTo()</a>, <a class="el" href="class_npc_activity_state.html#a74af83fda281a353c8f2bf708aa5c26e">NpcActivityState.OnHit()</a>, <a class="el" href="class_npc_idle_state.html#a28c2c4055c52ac80ed3c943ecbd26646">NpcIdleState.OnHit()</a>, <a class="el" href="#a4d7eb051543011505b46303f069656cc">PlaceOnNavMesh()</a>, et <a class="el" href="#aacf6cf82ecf8244ca72a4ac583cf38ba">TryGetRandomPoint()</a>.</p>
+
+</div>
+</div>
+<a id="a2a4c4c06de11f7937adf349c0ef7c036" name="a2a4c4c06de11f7937adf349c0ef7c036"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2a4c4c06de11f7937adf349c0ef7c036">&#9670;&#160;</a></span>HitHash</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">readonly int NpcSystemMgr.HitHash = Animator.StringToHash(&quot;Hit&quot;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a710d55f320b3afd98151302bca147225">ResetTrigger()</a>, et <a class="el" href="#a7ac4dde3b508edfe66606361334fac85">TriggerHit()</a>.</p>
+
+</div>
+</div>
+<a id="a28bbc8e6efec33386e71f10740f8c7af" name="a28bbc8e6efec33386e71f10740f8c7af"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a28bbc8e6efec33386e71f10740f8c7af">&#9670;&#160;</a></span>hitRecoverTime</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float NpcSystemMgr.hitRecoverTime = 1</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="class_npc_hit_state.html#a29fd2d6606256e4c565ca45e4de5ae30">NpcHitState.Begin()</a>, et <a class="el" href="#a94f9114101296fb4935c96f35d5a2fed">OnValidate()</a>.</p>
+
+</div>
+</div>
+<a id="a0aef2bd5752934aa027e5c7de1deb913" name="a0aef2bd5752934aa027e5c7de1deb913"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0aef2bd5752934aa027e5c7de1deb913">&#9670;&#160;</a></span>idle</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">readonly <a class="el" href="class_npc_idle_state.html">NpcIdleState</a> NpcSystemMgr.idle = new()</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a56f3caaf746852f8ec9f8e9b0ebee671">GetActivityState()</a>, <a class="el" href="class_npc_move_state.html#abad23f382951d05707529d963466f1d9">NpcMoveState.OnHit()</a>, <a class="el" href="class_npc_panic_state.html#a9dbb1f4ad322008eba0c12e1aeba5e1e">NpcPanicState.OnHit()</a>, <a class="el" href="class_npc_panic_state.html#afc213e56d08367e2eb9c46a1289538d0">NpcPanicState.OnPanic()</a>, <a class="el" href="class_npc_dead_state.html#ad0bfef36ed05a335847ac32947461847">NpcDeadState.OnRevive()</a>, <a class="el" href="#af57206b7a33f04da5c1560d6c38d2bcf">Start()</a>, <a class="el" href="class_npc_hit_state.html#a7480c94eab62b4d1cb4174094c10bb13">NpcHitState.UpdateState()</a>, et <a class="el" href="class_npc_move_state.html#a80a84748cc4e6cadaea847f1ed33ed12">NpcMoveState.UpdateState()</a>.</p>
+
+</div>
+</div>
+<a id="a56b7b020efe1787bee844fab617a722f" name="a56b7b020efe1787bee844fab617a722f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a56b7b020efe1787bee844fab617a722f">&#9670;&#160;</a></span>move</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">readonly <a class="el" href="class_npc_move_state.html">NpcMoveState</a> NpcSystemMgr.move = new()</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="class_npc_activity_state.html#aaa83d6cda7601a4c3311ca182014070d">NpcActivityState.OnMoveTo()</a>, <a class="el" href="class_npc_idle_state.html#a5e383560e8adbf837d3bcf0dafc3c79d">NpcIdleState.OnMoveTo()</a>, et <a class="el" href="class_npc_idle_state.html#af9ac66c772aff044c7400cf533411453">NpcIdleState.UpdateState()</a>.</p>
+
+</div>
+</div>
+<a id="affcfb55c8fdf2b083a91d1848e646acc" name="affcfb55c8fdf2b083a91d1848e646acc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#affcfb55c8fdf2b083a91d1848e646acc">&#9670;&#160;</a></span>MyAnimParameters</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">HashSet&lt;string&gt; NpcSystemMgr.MyAnimParameters = new()</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a39d3e07ac592f46d8b12268af1989086">GetAnimatorParameters()</a>, et <a class="el" href="#a205c1b031f73fc90e674cd9faf4636c0">HasParameter()</a>.</p>
+
+</div>
+</div>
+<a id="a0283102d19f538c4410bb727b466cdcd" name="a0283102d19f538c4410bb727b466cdcd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0283102d19f538c4410bb727b466cdcd">&#9670;&#160;</a></span>npcName</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">string NpcSystemMgr.npcName</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#aa6bfcf6a806840ecdcf0d0023686a877">DetectCategoryFromName()</a>, et <a class="el" href="#af57206b7a33f04da5c1560d6c38d2bcf">Start()</a>.</p>
+
+</div>
+</div>
+<a id="a0ab2310336eb4b4383f5ca407b30dd1a" name="a0ab2310336eb4b4383f5ca407b30dd1a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0ab2310336eb4b4383f5ca407b30dd1a">&#9670;&#160;</a></span>panic</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">readonly <a class="el" href="class_npc_panic_state.html">NpcPanicState</a> NpcSystemMgr.panic = new()</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="class_npc_hit_state.html#a344ac46f2b90f1859216bc0eb2a5b3d8">NpcHitState.EnterState()</a>, <a class="el" href="class_npc_activity_state.html#a9d677da845c0c457b33e4da6f7bae561">NpcActivityState.OnPanic()</a>, <a class="el" href="class_npc_idle_state.html#a0b558cf90c5d45d046630af2b0b8c1c7">NpcIdleState.OnPanic()</a>, <a class="el" href="class_npc_move_state.html#a2ad1b18372d43881cf3048733b5383e3">NpcMoveState.OnPanic()</a>, <a class="el" href="#aa8414bdd748e76010dfab7cf82683f8f">SetPanic()</a>, et <a class="el" href="class_npc_hit_state.html#a7480c94eab62b4d1cb4174094c10bb13">NpcHitState.UpdateState()</a>.</p>
+
+</div>
+</div>
+<a id="a80fc52dd361f6e4bc5c5304afa73d053" name="a80fc52dd361f6e4bc5c5304afa73d053"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a80fc52dd361f6e4bc5c5304afa73d053">&#9670;&#160;</a></span>PanicHash</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">readonly int NpcSystemMgr.PanicHash = Animator.StringToHash(&quot;Panic&quot;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a386ce3a365b16b0dfb72e276b8397d82">SetPanicParameter()</a>.</p>
+
+</div>
+</div>
+<a id="a932ea79cc9116895af9bc9bf6973fdf8" name="a932ea79cc9116895af9bc9bf6973fdf8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a932ea79cc9116895af9bc9bf6973fdf8">&#9670;&#160;</a></span>placeRadius</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float NpcSystemMgr.placeRadius = 10</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a94f9114101296fb4935c96f35d5a2fed">OnValidate()</a>, et <a class="el" href="#a4d7eb051543011505b46303f069656cc">PlaceOnNavMesh()</a>.</p>
+
+</div>
+</div>
+<a id="a348b60aa913d611e75aebd219a323ec6" name="a348b60aa913d611e75aebd219a323ec6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a348b60aa913d611e75aebd219a323ec6">&#9670;&#160;</a></span>pray</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">readonly <a class="el" href="class_npc_activity_state.html">NpcActivityState</a> NpcSystemMgr.pray = new(<a class="el" href="_list_enum_8cs.html#a9f220fe73fffb59e32f4e5d946ba8db3acf41c7c565972c06445458d3c53a9a29">NpcActivity.Pray</a>)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a56f3caaf746852f8ec9f8e9b0ebee671">GetActivityState()</a>.</p>
+
+</div>
+</div>
+<a id="ab9291989bfcfc0293e30ae2954acfb33" name="ab9291989bfcfc0293e30ae2954acfb33"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab9291989bfcfc0293e30ae2954acfb33">&#9670;&#160;</a></span>RequiredParams</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">readonly string [] NpcSystemMgr.RequiredParams</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<b>Valeur initiale :</b><div class="fragment"><div class="line">                                      =</div>
+<div class="line">{</div>
+<div class="line">    <span class="stringliteral">&quot;Speed&quot;</span>,</div>
+<div class="line">    <span class="stringliteral">&quot;Activity&quot;</span>,</div>
+<div class="line">    <span class="stringliteral">&quot;Panic&quot;</span>,</div>
+<div class="line">    <span class="stringliteral">&quot;Dead&quot;</span>,</div>
+<div class="line">    <span class="stringliteral">&quot;Fidget&quot;</span>,</div>
+<div class="line">    <span class="stringliteral">&quot;Hit&quot;</span>,</div>
+<div class="line">    <span class="stringliteral">&quot;Greet&quot;</span>,</div>
+<div class="line">    <span class="stringliteral">&quot;Bow&quot;</span>,</div>
+<div class="line">}</div>
+</div><!-- fragment -->
+<p class="reference">Référencé par <a class="el" href="#a64893ebea4825ad51560bd1670b29005">ValidateAnimator()</a>.</p>
+
+</div>
+</div>
+<a id="a4eebf037de1f292f210c06158ca47878" name="a4eebf037de1f292f210c06158ca47878"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4eebf037de1f292f210c06158ca47878">&#9670;&#160;</a></span>runSpeed</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float NpcSystemMgr.runSpeed = 5f</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a94aac7a98d01dfd9e415b7533a51030c">ApplyCategoryPreset()</a>, <a class="el" href="#a94f9114101296fb4935c96f35d5a2fed">OnValidate()</a>, <a class="el" href="#a57d63cf6ab4422817a298468952961d1">UpdateSpeedParameter()</a>, et <a class="el" href="#a1b288a2cb5004d941b359e8428bbf60e">UseRunSpeed()</a>.</p>
+
+</div>
+</div>
+<a id="a1737b6d513d5cdeaf6f94bb4d1987a72" name="a1737b6d513d5cdeaf6f94bb4d1987a72"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1737b6d513d5cdeaf6f94bb4d1987a72">&#9670;&#160;</a></span>sit</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">readonly <a class="el" href="class_npc_activity_state.html">NpcActivityState</a> NpcSystemMgr.sit = new(<a class="el" href="_list_enum_8cs.html#a9f220fe73fffb59e32f4e5d946ba8db3a0ba672e3acbda6fa67c1f7b32f139979">NpcActivity.Sit</a>)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a56f3caaf746852f8ec9f8e9b0ebee671">GetActivityState()</a>.</p>
+
+</div>
+</div>
+<a id="ae02c592d280c19eb1bf1ecbe317619a3" name="ae02c592d280c19eb1bf1ecbe317619a3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae02c592d280c19eb1bf1ecbe317619a3">&#9670;&#160;</a></span>sleep</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">readonly <a class="el" href="class_npc_activity_state.html">NpcActivityState</a> NpcSystemMgr.sleep = new(<a class="el" href="_list_enum_8cs.html#a9f220fe73fffb59e32f4e5d946ba8db3a243924bfd56a682be235638b53961e09">NpcActivity.Sleep</a>)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a56f3caaf746852f8ec9f8e9b0ebee671">GetActivityState()</a>.</p>
+
+</div>
+</div>
+<a id="ac413cb66bc32228f68dcf41982019dad" name="ac413cb66bc32228f68dcf41982019dad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac413cb66bc32228f68dcf41982019dad">&#9670;&#160;</a></span>SpeedHash</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">readonly int NpcSystemMgr.SpeedHash = Animator.StringToHash(&quot;Speed&quot;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a57d63cf6ab4422817a298468952961d1">UpdateSpeedParameter()</a>.</p>
+
+</div>
+</div>
+<a id="a6066ab538b3515e20ebf13b2c498cbb2" name="a6066ab538b3515e20ebf13b2c498cbb2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6066ab538b3515e20ebf13b2c498cbb2">&#9670;&#160;</a></span>stuckTimeout</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float NpcSystemMgr.stuckTimeout = 3</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a94f9114101296fb4935c96f35d5a2fed">OnValidate()</a>, et <a class="el" href="class_npc_move_state.html#a80a84748cc4e6cadaea847f1ed33ed12">NpcMoveState.UpdateState()</a>.</p>
+
+</div>
+</div>
+<a id="ab3e76ef19a182cfddd5c7280e221b8f6" name="ab3e76ef19a182cfddd5c7280e221b8f6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab3e76ef19a182cfddd5c7280e221b8f6">&#9670;&#160;</a></span>talk</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">readonly <a class="el" href="class_npc_activity_state.html">NpcActivityState</a> NpcSystemMgr.talk = new(<a class="el" href="_list_enum_8cs.html#a9f220fe73fffb59e32f4e5d946ba8db3ad7663fa42334fe2bdff69b245bf44c7e">NpcActivity.Talk</a>)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a56f3caaf746852f8ec9f8e9b0ebee671">GetActivityState()</a>.</p>
+
+</div>
+</div>
+<a id="ad3336cf108f090830e28f233df3b76d1" name="ad3336cf108f090830e28f233df3b76d1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad3336cf108f090830e28f233df3b76d1">&#9670;&#160;</a></span>terrain</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_terrain_service.html">TerrainService</a> NpcSystemMgr.terrain</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="afb4e22f6e421affee439d81f8a0d11e3" name="afb4e22f6e421affee439d81f8a0d11e3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afb4e22f6e421affee439d81f8a0d11e3">&#9670;&#160;</a></span>UpperLayerIndex</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const int NpcSystemMgr.UpperLayerIndex = 1</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a95170b39406dfdb4d77aae0735ed4349">SetUpperLayerWeight()</a>, et <a class="el" href="#af57206b7a33f04da5c1560d6c38d2bcf">Start()</a>.</p>
+
+</div>
+</div>
+<a id="a5f65a632b8e6f5a13bab9882800b4bf1" name="a5f65a632b8e6f5a13bab9882800b4bf1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5f65a632b8e6f5a13bab9882800b4bf1">&#9670;&#160;</a></span>walkSpeed</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float NpcSystemMgr.walkSpeed = 1.5f</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a94aac7a98d01dfd9e415b7533a51030c">ApplyCategoryPreset()</a>, <a class="el" href="#a94f9114101296fb4935c96f35d5a2fed">OnValidate()</a>, <a class="el" href="#a57d63cf6ab4422817a298468952961d1">UpdateSpeedParameter()</a>, et <a class="el" href="#aa325c24f0f50ebce33f447f10ce962ff">UseWalkSpeed()</a>.</p>
+
+</div>
+</div>
+<a id="a0feb67b5a99545dbc8003018d96ff18e" name="a0feb67b5a99545dbc8003018d96ff18e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0feb67b5a99545dbc8003018d96ff18e">&#9670;&#160;</a></span>wander</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool NpcSystemMgr.wander = true</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="class_npc_idle_state.html#af9ac66c772aff044c7400cf533411453">NpcIdleState.UpdateState()</a>.</p>
+
+</div>
+</div>
+<a id="acf5096028ba6a0ae321ed07cf78a5c5e" name="acf5096028ba6a0ae321ed07cf78a5c5e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acf5096028ba6a0ae321ed07cf78a5c5e">&#9670;&#160;</a></span>wanderPause</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Vector2 NpcSystemMgr.wanderPause = new Vector2(3, 8)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a94f9114101296fb4935c96f35d5a2fed">OnValidate()</a>, et <a class="el" href="class_npc_idle_state.html#af16c4289e288f410dcffe2971892da1a">NpcIdleState.ScheduleWander()</a>.</p>
+
+</div>
+</div>
+<a id="a004bb6032885e37ac43ce2afc0035725" name="a004bb6032885e37ac43ce2afc0035725"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a004bb6032885e37ac43ce2afc0035725">&#9670;&#160;</a></span>wanderRadius</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float NpcSystemMgr.wanderRadius = 12</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a8a741826ec7fa40758576bf17e2281f8">OnDrawGizmosSelected()</a>, <a class="el" href="#a94f9114101296fb4935c96f35d5a2fed">OnValidate()</a>, et <a class="el" href="#aacf6cf82ecf8244ca72a4ac583cf38ba">TryGetRandomPoint()</a>.</p>
+
+</div>
+</div>
+<a id="a3a51052d5f5164a1fcd45356f5bb577d" name="a3a51052d5f5164a1fcd45356f5bb577d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3a51052d5f5164a1fcd45356f5bb577d">&#9670;&#160;</a></span>work</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">readonly <a class="el" href="class_npc_activity_state.html">NpcActivityState</a> NpcSystemMgr.work = new(<a class="el" href="_list_enum_8cs.html#a9f220fe73fffb59e32f4e5d946ba8db3a0f9263536b9fc61ada745644735bfd8f">NpcActivity.Work</a>)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a56f3caaf746852f8ec9f8e9b0ebee671">GetActivityState()</a>.</p>
+
+</div>
+</div>
+<a name="doc-property-members" id="doc-property-members"></a><h2 id="header-doc-property-members" class="groupheader">Documentation des propriétés</h2>
+<a id="af6d59097801c77e12ddbcfdefde53e63" name="af6d59097801c77e12ddbcfdefde53e63"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af6d59097801c77e12ddbcfdefde53e63">&#9670;&#160;</a></span>Agent</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">NavMeshAgent NpcSystemMgr.Agent</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel get">get</span><span class="mlabel private-set">private set</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a85057fb3e8a3c581229963862bea30c0">AgentHasArrived()</a>, <a class="el" href="#a698ae93468393e3f70f715be04de0ce2">Awake()</a>, <a class="el" href="#a48ec28c2b8792b54f27ec6cc16f76df0">MoveAgentTo()</a>, <a class="el" href="#a9d51f821d2840ac1ed79b2fb30fef0a4">PauseAgent()</a>, <a class="el" href="#a4d7eb051543011505b46303f069656cc">PlaceOnNavMesh()</a>, <a class="el" href="#a64c693034e5c6ec18864c4376b157d0f">ResumeAgent()</a>, <a class="el" href="#a38a928deb2e77d39f8f17fa4dea7fb8d">StopAgent()</a>, <a class="el" href="class_npc_move_state.html#a80a84748cc4e6cadaea847f1ed33ed12">NpcMoveState.UpdateState()</a>, <a class="el" href="#a1b288a2cb5004d941b359e8428bbf60e">UseRunSpeed()</a>, et <a class="el" href="#aa325c24f0f50ebce33f447f10ce962ff">UseWalkSpeed()</a>.</p>
+
+</div>
+</div>
+<a id="a808efef1aa4c4209b0cee3039e666652" name="a808efef1aa4c4209b0cee3039e666652"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a808efef1aa4c4209b0cee3039e666652">&#9670;&#160;</a></span>Anim</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">Animator NpcSystemMgr.Anim</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel get">get</span><span class="mlabel private-set">private set</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a698ae93468393e3f70f715be04de0ce2">Awake()</a>, <a class="el" href="#a170265d758324d22301a8b1c97a992d8">CancelFidget()</a>, <a class="el" href="#a39d3e07ac592f46d8b12268af1989086">GetAnimatorParameters()</a>, <a class="el" href="#a710d55f320b3afd98151302bca147225">ResetTrigger()</a>, <a class="el" href="#a8125d30da2e0baebfcb1565f3a7d2498">ReturnToLocomotion()</a>, <a class="el" href="#a0ab9f26422489b1d64db8a65fcec4782">SetActivityParameter()</a>, <a class="el" href="#a629fbfdefcf17abcd8d2b38f18b59552">SetDeadParameter()</a>, <a class="el" href="#a386ce3a365b16b0dfb72e276b8397d82">SetPanicParameter()</a>, <a class="el" href="#a95170b39406dfdb4d77aae0735ed4349">SetUpperLayerWeight()</a>, <a class="el" href="#a566f58f80f1d06b4cfabba979eb8f156">TriggerBow()</a>, <a class="el" href="#a32d01428b4387038f3a89bbb57ec023d">TriggerFidget()</a>, <a class="el" href="#a67076cb9c90f11699ce4f777a4e18fae">TriggerGreet()</a>, <a class="el" href="#a7ac4dde3b508edfe66606361334fac85">TriggerHit()</a>, <a class="el" href="#a57d63cf6ab4422817a298468952961d1">UpdateSpeedParameter()</a>, et <a class="el" href="#a64893ebea4825ad51560bd1670b29005">ValidateAnimator()</a>.</p>
+
+</div>
+</div>
+<a id="a57610a8e35418a7c0f1187d8ee8690d8" name="a57610a8e35418a7c0f1187d8ee8690d8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a57610a8e35418a7c0f1187d8ee8690d8">&#9670;&#160;</a></span>CurrentActivity</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_list_enum_8cs.html#a9f220fe73fffb59e32f4e5d946ba8db3">NpcActivity</a> NpcSystemMgr.CurrentActivity</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel get">get</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="class_npc_idle_state.html#a2e533903f6183cdb2606ebe1a2ad0ee1">NpcIdleState.OnActivity()</a>, et <a class="el" href="#a883c13061f54d63ed1374f5df0bedc68">StopTalk()</a>.</p>
+
+</div>
+</div>
+<a id="a61339f3ef0a9de5619b6f37ee8bb4944" name="a61339f3ef0a9de5619b6f37ee8bb4944"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a61339f3ef0a9de5619b6f37ee8bb4944">&#9670;&#160;</a></span>CurrentSpeed</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float NpcSystemMgr.CurrentSpeed</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel get">get</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a57d63cf6ab4422817a298468952961d1">UpdateSpeedParameter()</a>, <a class="el" href="class_npc_idle_state.html#af9ac66c772aff044c7400cf533411453">NpcIdleState.UpdateState()</a>, et <a class="el" href="class_npc_move_state.html#a80a84748cc4e6cadaea847f1ed33ed12">NpcMoveState.UpdateState()</a>.</p>
+
+</div>
+</div>
+<a id="a896bd30c1ee3f58678dd3ff9ce438ff5" name="a896bd30c1ee3f58678dd3ff9ce438ff5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a896bd30c1ee3f58678dd3ff9ce438ff5">&#9670;&#160;</a></span>CurrentState</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_npc_state.html">NpcState</a> NpcSystemMgr.CurrentState</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel get">get</span><span class="mlabel private-set">private set</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a4b09655de0b56a08ec878495ca0c6557">Bow()</a>, <a class="el" href="#abd3652cd2d60fdb4d37c422fe93f8bd7">Die()</a>, <a class="el" href="#a245ce8880c3a4e637b8a15160e0bbf6a">Greet()</a>, <a class="el" href="#a691a04c4db29c29bad47383d8f2dff78">Hit()</a>, <a class="el" href="#acddb9ab83d0de0a38b487c6f2e84d9ef">Initialize()</a>, <a class="el" href="#ae1f56e0d66d36bbc4a8b748678bea67b">MoveTo()</a>, <a class="el" href="#a9ce66645af0a7789fcefaf0554da6175">Revive()</a>, <a class="el" href="#af9dfb6674d9aac0d49e02eb4ef7fc23f">SetActivity()</a>, <a class="el" href="#aa8414bdd748e76010dfab7cf82683f8f">SetPanic()</a>, <a class="el" href="#af57206b7a33f04da5c1560d6c38d2bcf">Start()</a>, <a class="el" href="#a6c1e87f2340870397a3b6dfd36cb990d">TransitionTo()</a>, <a class="el" href="#a67288b5c45d56a7cf3b694e3d0f9f936">Update()</a>, et <a class="el" href="class_npc_move_state.html#a80a84748cc4e6cadaea847f1ed33ed12">NpcMoveState.UpdateState()</a>.</p>
+
+</div>
+</div>
+<a id="aa0c975aecfa45f0befaaf34eee83aa1f" name="aa0c975aecfa45f0befaaf34eee83aa1f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa0c975aecfa45f0befaaf34eee83aa1f">&#9670;&#160;</a></span>Destination</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">Vector3 NpcSystemMgr.Destination</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel get">get</span><span class="mlabel set">set</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="class_npc_move_state.html#a62ceeb2ecbd0efacfa2307414f3a4c3d">NpcMoveState.EnterState()</a>, et <a class="el" href="#af57206b7a33f04da5c1560d6c38d2bcf">Start()</a>.</p>
+
+</div>
+</div>
+<a id="a4f515e776dcd06a0ce9caa2b2fe26dfd" name="a4f515e776dcd06a0ce9caa2b2fe26dfd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4f515e776dcd06a0ce9caa2b2fe26dfd">&#9670;&#160;</a></span>HomePosition</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">Vector3 NpcSystemMgr.HomePosition</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel get">get</span><span class="mlabel private-set">private set</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a8a741826ec7fa40758576bf17e2281f8">OnDrawGizmosSelected()</a>, <a class="el" href="#af57206b7a33f04da5c1560d6c38d2bcf">Start()</a>, et <a class="el" href="#aacf6cf82ecf8244ca72a4ac583cf38ba">TryGetRandomPoint()</a>.</p>
+
+</div>
+</div>
+<a id="ad04ff1c59736f9dd9b046454880f0178" name="ad04ff1c59736f9dd9b046454880f0178"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad04ff1c59736f9dd9b046454880f0178">&#9670;&#160;</a></span>IsDead</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool NpcSystemMgr.IsDead</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel get">get</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a67288b5c45d56a7cf3b694e3d0f9f936">Update()</a>.</p>
+
+</div>
+</div>
+<a id="a472771a62eb7d9aeddf50b807a0d2ffa" name="a472771a62eb7d9aeddf50b807a0d2ffa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a472771a62eb7d9aeddf50b807a0d2ffa">&#9670;&#160;</a></span>IsPanicking</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool NpcSystemMgr.IsPanicking</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel get">get</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a8559cde8be07d02df81e3f014cafb2ab" name="a8559cde8be07d02df81e3f014cafb2ab"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8559cde8be07d02df81e3f014cafb2ab">&#9670;&#160;</a></span>PreviousState</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_npc_state.html">NpcState</a> NpcSystemMgr.PreviousState</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel get">get</span><span class="mlabel private-set">private set</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-event-members" id="doc-event-members"></a><h2 id="header-doc-event-members" class="groupheader">Documentation des événements</h2>
+<a id="a73d73cdea6671c22ba79424c27b068f6" name="a73d73cdea6671c22ba79424c27b068f6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a73d73cdea6671c22ba79424c27b068f6">&#9670;&#160;</a></span>arrived</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Action NpcSystemMgr.arrived</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a1b81d7fd25596d103f6f804dff9c84d9">NotifyArrived()</a>.</p>
+
+</div>
+</div>
+<a id="a7938c47dee81106191b627f39d6edcc3" name="a7938c47dee81106191b627f39d6edcc3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7938c47dee81106191b627f39d6edcc3">&#9670;&#160;</a></span>stateChange</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Action&lt;<a class="el" href="class_npc_state.html">NpcState</a>&gt; NpcSystemMgr.stateChange</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#acddb9ab83d0de0a38b487c6f2e84d9ef">Initialize()</a>, et <a class="el" href="#a6c1e87f2340870397a3b6dfd36cb990d">TransitionTo()</a>.</p>
+
+</div>
+</div>
+<hr/>La documentation de cette classe a été générée à partir du fichier suivant :<ul>
+<li>Scripts/DesignPattern/StatePattern/NpcAiState/<a class="el" href="_npc_system_mgr_8cs.html">NpcSystemMgr.cs</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- HTML footer for doxygen 1.18.0-->
+<!-- start footer part -->
+<footer class="roga-footer">
+  <div class="roga-footer-copy">
+    <a class="roga-credit-link" href="https://www.youtube.com/@roga_dev" target="_blank" rel="noopener noreferrer"><strong>RoGa Dev</strong></a>
+    <span>Retrouve-moi sur les réseaux !</span>
+  </div>
+  <nav class="roga-social-links" aria-label="Suivre RoGa Dev">
+    <a href="https://www.twitch.tv/roga_dev" target="_blank" rel="noopener noreferrer">Twitch <span>@roga_dev</span></a>
+    <a href="https://www.tiktok.com/@roga_dev" target="_blank" rel="noopener noreferrer">TikTok <span>@roga_dev</span></a>
+    <a href="https://www.youtube.com/@roga_dev" target="_blank" rel="noopener noreferrer">YouTube <span>@roga_dev</span></a>
+  </nav>
+</footer>
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="class_npc_system_mgr.html">NpcSystemMgr</a></li>
+  </ul>
+</div>
+</body>
+</html>

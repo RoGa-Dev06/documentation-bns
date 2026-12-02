@@ -1,0 +1,578 @@
+<!-- HTML header for doxygen 1.18.0-->
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Bear Next Sword: Référence de la classe NpcIdleState</title>
+<link rel="icon" href="favicon.svg" type="image/x-icon" />
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/javascript" src="darkmode_toggle.js"></script>
+<script type="text/javascript" src="branding.js"></script>
+<link href="stylesheet.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectlogo"><img alt="Logo" src="logo.svg"/></td>
+  <td id="projectalign">
+   <div id="projectname">Bear Next Sword<span id="projectnumber">&#160;1.0.0</span>
+   </div>
+   <div id="projectbrief">Documentation du code C# de mon jeu BNS, que je crée dans le but d&#39;une game jam</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<div class="roga-header-strip">
+  <div class="roga-brand-lockup">
+    <a class="roga-brand-name" href="index.html">RoGa Dev</a>
+    <span class="roga-brand-tagline">Développement, jeux vidéo et création</span>
+  </div>
+  <nav class="roga-social-links" aria-label="Réseaux sociaux de RoGa Dev">
+    <a href="https://www.twitch.tv/roga_dev" target="_blank" rel="noopener noreferrer">Twitch <span>@roga_dev</span></a>
+    <a href="https://www.tiktok.com/@roga_dev" target="_blank" rel="noopener noreferrer">TikTok <span>@roga_dev</span></a>
+    <a href="https://www.youtube.com/@roga_dev" target="_blank" rel="noopener noreferrer">YouTube <span>@roga_dev</span></a>
+  </nav>
+  <a class="roga-download-link" href="https://roga-dev.itch.io/bear-next-sword" target="_blank" rel="noopener noreferrer">Télécharger le jeu</a>
+</div>
+<!-- end header part -->
+<!-- Généré par Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Recherche" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('class_npc_idle_state.html','','class_npc_idle_state-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Chargement...</div>
+<div class="SRStatus" id="Searching">Recherche...</div>
+<div class="SRStatus" id="NoMatches">Aucune correspondance</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Référence de la classe NpcIdleState</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="dynheader">
+Graphe d'héritage de NpcIdleState:</div>
+<div class="dyncontent">
+ <div class="center">
+  <img src="class_npc_idle_state.png" usemap="#NpcIdleState_map" alt=""/>
+  <map id="NpcIdleState_map" name="NpcIdleState_map">
+<area href="class_npc_state.html" alt="NpcState" shape="rect" coords="0,0,83,24"/>
+  </map>
+</div></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Fonctions membres publiques</h2></td></tr>
+<tr class="memitem:a5b9e9bfc491d79d09e9a686c54125f15" id="r_a5b9e9bfc491d79d09e9a686c54125f15"><td class="memItemLeft">override void&#160;</td><td class="memItemRight"><a class="el" href="#a5b9e9bfc491d79d09e9a686c54125f15">EnterState</a> (<a class="el" href="class_npc_system_mgr.html">NpcSystemMgr</a> mgr)</td></tr>
+<tr class="memitem:a82d2f772fe4dc696a944f53b270964bb" id="r_a82d2f772fe4dc696a944f53b270964bb"><td class="memItemLeft">override void&#160;</td><td class="memItemRight"><a class="el" href="#a82d2f772fe4dc696a944f53b270964bb">ExitState</a> (<a class="el" href="class_npc_system_mgr.html">NpcSystemMgr</a> mgr)</td></tr>
+<tr class="memitem:a2e533903f6183cdb2606ebe1a2ad0ee1" id="r_a2e533903f6183cdb2606ebe1a2ad0ee1"><td class="memItemLeft">override void&#160;</td><td class="memItemRight"><a class="el" href="#a2e533903f6183cdb2606ebe1a2ad0ee1">OnActivity</a> (<a class="el" href="class_npc_system_mgr.html">NpcSystemMgr</a> mgr, <a class="el" href="_list_enum_8cs.html#a9f220fe73fffb59e32f4e5d946ba8db3">NpcActivity</a> activity)</td></tr>
+<tr class="memitem:af826714a14fb85147b4ab42c634d7bfd" id="r_af826714a14fb85147b4ab42c634d7bfd"><td class="memItemLeft">override void&#160;</td><td class="memItemRight"><a class="el" href="#af826714a14fb85147b4ab42c634d7bfd">OnBow</a> (<a class="el" href="class_npc_system_mgr.html">NpcSystemMgr</a> mgr)</td></tr>
+<tr class="memitem:a1ce1d46a3a1a9c561f068a17fdb4d156" id="r_a1ce1d46a3a1a9c561f068a17fdb4d156"><td class="memItemLeft">override void&#160;</td><td class="memItemRight"><a class="el" href="#a1ce1d46a3a1a9c561f068a17fdb4d156">OnGreet</a> (<a class="el" href="class_npc_system_mgr.html">NpcSystemMgr</a> mgr)</td></tr>
+<tr class="memitem:a28c2c4055c52ac80ed3c943ecbd26646" id="r_a28c2c4055c52ac80ed3c943ecbd26646"><td class="memItemLeft">override void&#160;</td><td class="memItemRight"><a class="el" href="#a28c2c4055c52ac80ed3c943ecbd26646">OnHit</a> (<a class="el" href="class_npc_system_mgr.html">NpcSystemMgr</a> mgr)</td></tr>
+<tr class="memitem:a5e383560e8adbf837d3bcf0dafc3c79d" id="r_a5e383560e8adbf837d3bcf0dafc3c79d"><td class="memItemLeft">override void&#160;</td><td class="memItemRight"><a class="el" href="#a5e383560e8adbf837d3bcf0dafc3c79d">OnMoveTo</a> (<a class="el" href="class_npc_system_mgr.html">NpcSystemMgr</a> mgr, Vector3 destination)</td></tr>
+<tr class="memitem:a0b558cf90c5d45d046630af2b0b8c1c7" id="r_a0b558cf90c5d45d046630af2b0b8c1c7"><td class="memItemLeft">override void&#160;</td><td class="memItemRight"><a class="el" href="#a0b558cf90c5d45d046630af2b0b8c1c7">OnPanic</a> (<a class="el" href="class_npc_system_mgr.html">NpcSystemMgr</a> mgr, bool panic)</td></tr>
+<tr class="memitem:af9ac66c772aff044c7400cf533411453" id="r_af9ac66c772aff044c7400cf533411453"><td class="memItemLeft">override void&#160;</td><td class="memItemRight"><a class="el" href="#af9ac66c772aff044c7400cf533411453">UpdateState</a> (<a class="el" href="class_npc_system_mgr.html">NpcSystemMgr</a> mgr)</td></tr>
+<tr class="inherit_header pub_methods_class_npc_state"><td colspan="2">Fonctions membres publiques hérités de <a class="el" href="class_npc_state.html">NpcState</a></td></tr>
+<tr class="memitem:a7be4fd2e07617449e8ac2217d0573188 pub_methods_class_npc_state" id="r_a7be4fd2e07617449e8ac2217d0573188"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="class_npc_state.html#a7be4fd2e07617449e8ac2217d0573188">OnDie</a> (<a class="el" href="class_npc_system_mgr.html">NpcSystemMgr</a> mgr)</td></tr>
+<tr class="memitem:abe11ed69158d5a8baf2833ea580838f5 pub_methods_class_npc_state" id="r_abe11ed69158d5a8baf2833ea580838f5"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="class_npc_state.html#abe11ed69158d5a8baf2833ea580838f5">OnRevive</a> (<a class="el" href="class_npc_system_mgr.html">NpcSystemMgr</a> mgr)</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Fonctions membres privées</h2></td></tr>
+<tr class="memitem:a779187e64dc7914fde4c65b7ff3b4538" id="r_a779187e64dc7914fde4c65b7ff3b4538"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a779187e64dc7914fde4c65b7ff3b4538">ScheduleFidget</a> (<a class="el" href="class_npc_system_mgr.html">NpcSystemMgr</a> mgr)</td></tr>
+<tr class="memitem:af16c4289e288f410dcffe2971892da1a" id="r_af16c4289e288f410dcffe2971892da1a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af16c4289e288f410dcffe2971892da1a">ScheduleWander</a> (<a class="el" href="class_npc_system_mgr.html">NpcSystemMgr</a> mgr)</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Attributs privés</h2></td></tr>
+<tr class="memitem:aa00cea896eeffe13f9b5f808270a32b7" id="r_aa00cea896eeffe13f9b5f808270a32b7"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#aa00cea896eeffe13f9b5f808270a32b7">nextFidget</a></td></tr>
+<tr class="memitem:afcb7afd91a77cc4fa0ddd08845c9e746" id="r_afcb7afd91a77cc4fa0ddd08845c9e746"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#afcb7afd91a77cc4fa0ddd08845c9e746">nextWander</a></td></tr>
+</table>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentation des fonctions membres</h2>
+<a id="a5b9e9bfc491d79d09e9a686c54125f15" name="a5b9e9bfc491d79d09e9a686c54125f15"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5b9e9bfc491d79d09e9a686c54125f15">&#9670;&#160;</a></span>EnterState()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">override void NpcIdleState.EnterState </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_npc_system_mgr.html">NpcSystemMgr</a></td>          <td class="paramname"><span class="paramname"><em>mgr</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Réimplémentée à partir de <a class="el" href="class_npc_state.html#a15ee24f2a5b2a9c56fc0da82a529eba2">NpcState</a>.</p>
+
+<p class="reference">Références <a class="el" href="class_npc_system_mgr.html#a64c693034e5c6ec18864c4376b157d0f">NpcSystemMgr.ResumeAgent()</a>, <a class="el" href="#a779187e64dc7914fde4c65b7ff3b4538">ScheduleFidget()</a>, <a class="el" href="#af16c4289e288f410dcffe2971892da1a">ScheduleWander()</a>, <a class="el" href="class_npc_system_mgr.html#a0ab9f26422489b1d64db8a65fcec4782">NpcSystemMgr.SetActivityParameter()</a>, <a class="el" href="class_npc_system_mgr.html#a38a928deb2e77d39f8f17fa4dea7fb8d">NpcSystemMgr.StopAgent()</a>, et <a class="el" href="class_npc_system_mgr.html#aa325c24f0f50ebce33f447f10ce962ff">NpcSystemMgr.UseWalkSpeed()</a>.</p>
+
+</div>
+</div>
+<a id="a82d2f772fe4dc696a944f53b270964bb" name="a82d2f772fe4dc696a944f53b270964bb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a82d2f772fe4dc696a944f53b270964bb">&#9670;&#160;</a></span>ExitState()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">override void NpcIdleState.ExitState </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_npc_system_mgr.html">NpcSystemMgr</a></td>          <td class="paramname"><span class="paramname"><em>mgr</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Réimplémentée à partir de <a class="el" href="class_npc_state.html#ae39a706420228eb53ab7ca6fc970a5ef">NpcState</a>.</p>
+
+</div>
+</div>
+<a id="a2e533903f6183cdb2606ebe1a2ad0ee1" name="a2e533903f6183cdb2606ebe1a2ad0ee1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2e533903f6183cdb2606ebe1a2ad0ee1">&#9670;&#160;</a></span>OnActivity()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">override void NpcIdleState.OnActivity </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_npc_system_mgr.html">NpcSystemMgr</a></td>          <td class="paramname"><span class="paramname"><em>mgr</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="_list_enum_8cs.html#a9f220fe73fffb59e32f4e5d946ba8db3">NpcActivity</a></td>          <td class="paramname"><span class="paramname"><em>activity</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Réimplémentée à partir de <a class="el" href="class_npc_state.html#a008e51503f449a3e7c8dfc83aa406cf7">NpcState</a>.</p>
+
+<p class="reference">Références <a class="el" href="class_npc_system_mgr.html#a57610a8e35418a7c0f1187d8ee8690d8">NpcSystemMgr.CurrentActivity</a>, <a class="el" href="class_npc_system_mgr.html#a56f3caaf746852f8ec9f8e9b0ebee671">NpcSystemMgr.GetActivityState()</a>, et <a class="el" href="class_npc_system_mgr.html#a6c1e87f2340870397a3b6dfd36cb990d">NpcSystemMgr.TransitionTo()</a>.</p>
+
+</div>
+</div>
+<a id="af826714a14fb85147b4ab42c634d7bfd" name="af826714a14fb85147b4ab42c634d7bfd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af826714a14fb85147b4ab42c634d7bfd">&#9670;&#160;</a></span>OnBow()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">override void NpcIdleState.OnBow </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_npc_system_mgr.html">NpcSystemMgr</a></td>          <td class="paramname"><span class="paramname"><em>mgr</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Réimplémentée à partir de <a class="el" href="class_npc_state.html#a5b42cdd0fdf19c51d8a81661a7a05739">NpcState</a>.</p>
+
+<p class="reference">Références <a class="el" href="class_npc_system_mgr.html#a566f58f80f1d06b4cfabba979eb8f156">NpcSystemMgr.TriggerBow()</a>.</p>
+
+</div>
+</div>
+<a id="a1ce1d46a3a1a9c561f068a17fdb4d156" name="a1ce1d46a3a1a9c561f068a17fdb4d156"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1ce1d46a3a1a9c561f068a17fdb4d156">&#9670;&#160;</a></span>OnGreet()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">override void NpcIdleState.OnGreet </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_npc_system_mgr.html">NpcSystemMgr</a></td>          <td class="paramname"><span class="paramname"><em>mgr</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Réimplémentée à partir de <a class="el" href="class_npc_state.html#ab46a56dd4f5f542cc2288c103a02dfa8">NpcState</a>.</p>
+
+<p class="reference">Références <a class="el" href="class_npc_system_mgr.html#a67076cb9c90f11699ce4f777a4e18fae">NpcSystemMgr.TriggerGreet()</a>.</p>
+
+</div>
+</div>
+<a id="a28c2c4055c52ac80ed3c943ecbd26646" name="a28c2c4055c52ac80ed3c943ecbd26646"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a28c2c4055c52ac80ed3c943ecbd26646">&#9670;&#160;</a></span>OnHit()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">override void NpcIdleState.OnHit </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_npc_system_mgr.html">NpcSystemMgr</a></td>          <td class="paramname"><span class="paramname"><em>mgr</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Réimplémentée à partir de <a class="el" href="class_npc_state.html#a0e52e6139967901daaa358614d6817e9">NpcState</a>.</p>
+
+<p class="reference">Références <a class="el" href="class_npc_system_mgr.html#a57dbbbc6f06aff80d92fdff4f09686d2">NpcSystemMgr.hit</a>, et <a class="el" href="class_npc_system_mgr.html#a6c1e87f2340870397a3b6dfd36cb990d">NpcSystemMgr.TransitionTo()</a>.</p>
+
+</div>
+</div>
+<a id="a5e383560e8adbf837d3bcf0dafc3c79d" name="a5e383560e8adbf837d3bcf0dafc3c79d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5e383560e8adbf837d3bcf0dafc3c79d">&#9670;&#160;</a></span>OnMoveTo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">override void NpcIdleState.OnMoveTo </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_npc_system_mgr.html">NpcSystemMgr</a></td>          <td class="paramname"><span class="paramname"><em>mgr</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Vector3</td>          <td class="paramname"><span class="paramname"><em>destination</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Réimplémentée à partir de <a class="el" href="class_npc_state.html#a1f6f710be914aa93dc527e1310487d27">NpcState</a>.</p>
+
+<p class="reference">Références <a class="el" href="class_npc_system_mgr.html#a56b7b020efe1787bee844fab617a722f">NpcSystemMgr.move</a>, et <a class="el" href="class_npc_system_mgr.html#a6c1e87f2340870397a3b6dfd36cb990d">NpcSystemMgr.TransitionTo()</a>.</p>
+
+</div>
+</div>
+<a id="a0b558cf90c5d45d046630af2b0b8c1c7" name="a0b558cf90c5d45d046630af2b0b8c1c7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0b558cf90c5d45d046630af2b0b8c1c7">&#9670;&#160;</a></span>OnPanic()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">override void NpcIdleState.OnPanic </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_npc_system_mgr.html">NpcSystemMgr</a></td>          <td class="paramname"><span class="paramname"><em>mgr</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>panic</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Réimplémentée à partir de <a class="el" href="class_npc_state.html#a90da493d125f2de9f31097e7765fa606">NpcState</a>.</p>
+
+<p class="reference">Références <a class="el" href="class_npc_system_mgr.html#a0ab2310336eb4b4383f5ca407b30dd1a">NpcSystemMgr.panic</a>, et <a class="el" href="class_npc_system_mgr.html#a6c1e87f2340870397a3b6dfd36cb990d">NpcSystemMgr.TransitionTo()</a>.</p>
+
+</div>
+</div>
+<a id="a779187e64dc7914fde4c65b7ff3b4538" name="a779187e64dc7914fde4c65b7ff3b4538"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a779187e64dc7914fde4c65b7ff3b4538">&#9670;&#160;</a></span>ScheduleFidget()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcIdleState.ScheduleFidget </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_npc_system_mgr.html">NpcSystemMgr</a></td>          <td class="paramname"><span class="paramname"><em>mgr</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="class_npc_system_mgr.html#a7b7e7ba838998322be31b443930bce17">NpcSystemMgr.fidgetDelay</a>, et <a class="el" href="#aa00cea896eeffe13f9b5f808270a32b7">nextFidget</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="#a5b9e9bfc491d79d09e9a686c54125f15">EnterState()</a>, et <a class="el" href="#af9ac66c772aff044c7400cf533411453">UpdateState()</a>.</p>
+
+</div>
+</div>
+<a id="af16c4289e288f410dcffe2971892da1a" name="af16c4289e288f410dcffe2971892da1a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af16c4289e288f410dcffe2971892da1a">&#9670;&#160;</a></span>ScheduleWander()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NpcIdleState.ScheduleWander </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_npc_system_mgr.html">NpcSystemMgr</a></td>          <td class="paramname"><span class="paramname"><em>mgr</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#aa00cea896eeffe13f9b5f808270a32b7">nextFidget</a>, et <a class="el" href="class_npc_system_mgr.html#acf5096028ba6a0ae321ed07cf78a5c5e">NpcSystemMgr.wanderPause</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="#a5b9e9bfc491d79d09e9a686c54125f15">EnterState()</a>, et <a class="el" href="#af9ac66c772aff044c7400cf533411453">UpdateState()</a>.</p>
+
+</div>
+</div>
+<a id="af9ac66c772aff044c7400cf533411453" name="af9ac66c772aff044c7400cf533411453"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af9ac66c772aff044c7400cf533411453">&#9670;&#160;</a></span>UpdateState()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">override void NpcIdleState.UpdateState </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_npc_system_mgr.html">NpcSystemMgr</a></td>          <td class="paramname"><span class="paramname"><em>mgr</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Réimplémentée à partir de <a class="el" href="class_npc_state.html#a94554b19d29a6611d611d60f342e3d3e">NpcState</a>.</p>
+
+<p class="reference">Références <a class="el" href="class_npc_system_mgr.html#a170265d758324d22301a8b1c97a992d8">NpcSystemMgr.CancelFidget()</a>, <a class="el" href="class_npc_system_mgr.html#a61339f3ef0a9de5619b6f37ee8bb4944">NpcSystemMgr.CurrentSpeed</a>, <a class="el" href="class_npc_system_mgr.html#a56b7b020efe1787bee844fab617a722f">NpcSystemMgr.move</a>, <a class="el" href="#aa00cea896eeffe13f9b5f808270a32b7">nextFidget</a>, <a class="el" href="#afcb7afd91a77cc4fa0ddd08845c9e746">nextWander</a>, <a class="el" href="#a779187e64dc7914fde4c65b7ff3b4538">ScheduleFidget()</a>, <a class="el" href="#af16c4289e288f410dcffe2971892da1a">ScheduleWander()</a>, <a class="el" href="class_npc_system_mgr.html#a6c1e87f2340870397a3b6dfd36cb990d">NpcSystemMgr.TransitionTo()</a>, <a class="el" href="class_npc_system_mgr.html#a32d01428b4387038f3a89bbb57ec023d">NpcSystemMgr.TriggerFidget()</a>, <a class="el" href="class_npc_system_mgr.html#aacf6cf82ecf8244ca72a4ac583cf38ba">NpcSystemMgr.TryGetRandomPoint()</a>, et <a class="el" href="class_npc_system_mgr.html#a0feb67b5a99545dbc8003018d96ff18e">NpcSystemMgr.wander</a>.</p>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Documentation des données membres</h2>
+<a id="aa00cea896eeffe13f9b5f808270a32b7" name="aa00cea896eeffe13f9b5f808270a32b7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa00cea896eeffe13f9b5f808270a32b7">&#9670;&#160;</a></span>nextFidget</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float NpcIdleState.nextFidget</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a779187e64dc7914fde4c65b7ff3b4538">ScheduleFidget()</a>, <a class="el" href="#af16c4289e288f410dcffe2971892da1a">ScheduleWander()</a>, et <a class="el" href="#af9ac66c772aff044c7400cf533411453">UpdateState()</a>.</p>
+
+</div>
+</div>
+<a id="afcb7afd91a77cc4fa0ddd08845c9e746" name="afcb7afd91a77cc4fa0ddd08845c9e746"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afcb7afd91a77cc4fa0ddd08845c9e746">&#9670;&#160;</a></span>nextWander</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float NpcIdleState.nextWander</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#af9ac66c772aff044c7400cf533411453">UpdateState()</a>.</p>
+
+</div>
+</div>
+<hr/>La documentation de cette classe a été générée à partir du fichier suivant :<ul>
+<li>Scripts/DesignPattern/StatePattern/NpcAiState/<a class="el" href="_npc_idle_state_8cs.html">NpcIdleState.cs</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- HTML footer for doxygen 1.18.0-->
+<!-- start footer part -->
+<footer class="roga-footer">
+  <div class="roga-footer-copy">
+    <a class="roga-credit-link" href="https://www.youtube.com/@roga_dev" target="_blank" rel="noopener noreferrer"><strong>RoGa Dev</strong></a>
+    <span>Retrouve-moi sur les réseaux !</span>
+  </div>
+  <nav class="roga-social-links" aria-label="Suivre RoGa Dev">
+    <a href="https://www.twitch.tv/roga_dev" target="_blank" rel="noopener noreferrer">Twitch <span>@roga_dev</span></a>
+    <a href="https://www.tiktok.com/@roga_dev" target="_blank" rel="noopener noreferrer">TikTok <span>@roga_dev</span></a>
+    <a href="https://www.youtube.com/@roga_dev" target="_blank" rel="noopener noreferrer">YouTube <span>@roga_dev</span></a>
+  </nav>
+</footer>
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="class_npc_idle_state.html">NpcIdleState</a></li>
+  </ul>
+</div>
+</body>
+</html>
