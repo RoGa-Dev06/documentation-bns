@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['testplayer_0',['TestPlayer',['../class_test_player.html',1,'']]]
+  ['rightarmedstate_0',['RightArmedState',['../class_right_armed_state.html',1,'']]],
+  ['runstate_1',['RunState',['../class_run_state.html',1,'']]]
 ];

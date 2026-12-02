@@ -141,11 +141,209 @@ Graphe d'héritage de MusicService:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Fonctions membres publiques</h2></td></tr>
+<tr class="memitem:a175099343c1b93409e42144f48889754" id="r_a175099343c1b93409e42144f48889754"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a175099343c1b93409e42144f48889754">AddMusic</a> (<a class="el" href="class_music_data.html">MusicData</a> data)</td></tr>
+<tr class="memitem:a5ad8952040472bfec6b37e97f9c43c5c" id="r_a5ad8952040472bfec6b37e97f9c43c5c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5ad8952040472bfec6b37e97f9c43c5c">RemoveMusic</a> (<a class="el" href="class_music_data.html">MusicData</a> data)</td></tr>
 <tr class="memitem:a6e4cca0fce382e0373da5dd010e7a0e8" id="r_a6e4cca0fce382e0373da5dd010e7a0e8"><td class="memItemLeft">override void&#160;</td><td class="memItemRight"><a class="el" href="#a6e4cca0fce382e0373da5dd010e7a0e8">StartService</a> ()</td></tr>
 <tr class="inherit_header pub_methods_class_ser_locat"><td colspan="2">Fonctions membres publiques hérités de <a class="el" href="class_ser_locat.html">SerLocat</a></td></tr>
 <tr class="memitem:a1d047fbf1b1b7557171c8cc95e086cd1 pub_methods_class_ser_locat" id="r_a1d047fbf1b1b7557171c8cc95e086cd1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="class_ser_locat.html#a1d047fbf1b1b7557171c8cc95e086cd1">StartService</a> ()</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Fonctions membres privées</h2></td></tr>
+<tr class="memitem:a6396ce8ecc444f3be82f3c77bd5b6bbc" id="r_a6396ce8ecc444f3be82f3c77bd5b6bbc"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6396ce8ecc444f3be82f3c77bd5b6bbc">Awake</a> ()</td></tr>
+<tr class="memitem:a8c00d6e7bceb68976fea6b23d9e00422" id="r_a8c00d6e7bceb68976fea6b23d9e00422"><td class="memItemLeft">IEnumerator&#160;</td><td class="memItemRight"><a class="el" href="#a8c00d6e7bceb68976fea6b23d9e00422">ChangeMusic</a> (<a class="el" href="class_music_data.html">MusicData</a> newData)</td></tr>
+<tr class="memitem:ac7fdb91f5aa84c385e881864226925d3" id="r_ac7fdb91f5aa84c385e881864226925d3"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac7fdb91f5aa84c385e881864226925d3">OnDestroy</a> ()</td></tr>
+<tr class="memitem:adab03d7f5414071061c1c793ea8f4765" id="r_adab03d7f5414071061c1c793ea8f4765"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#adab03d7f5414071061c1c793ea8f4765">OnEnable</a> ()</td></tr>
+<tr class="memitem:a0209d98ee19e7c2c504ac10f7b9685a2" id="r_a0209d98ee19e7c2c504ac10f7b9685a2"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a0209d98ee19e7c2c504ac10f7b9685a2">Refresh</a> ()</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Attributs privés</h2></td></tr>
+<tr class="memitem:a3da4f283f433dfc84628440e4e0c07a2" id="r_a3da4f283f433dfc84628440e4e0c07a2"><td class="memItemLeft">Dictionary&lt; string, <a class="el" href="class_music_data.html">MusicData</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a3da4f283f433dfc84628440e4e0c07a2">allData</a> = new()</td></tr>
+<tr class="memitem:acb673407b4d49e1fdda99473d4213b8e" id="r_acb673407b4d49e1fdda99473d4213b8e"><td class="memItemLeft">AudioSource&#160;</td><td class="memItemRight"><a class="el" href="#acb673407b4d49e1fdda99473d4213b8e">audioSource</a></td></tr>
+<tr class="memitem:a9755d1f9bdb10e27e1b7d5f6a008caa1" id="r_a9755d1f9bdb10e27e1b7d5f6a008caa1"><td class="memItemLeft">Dictionary&lt; string, AudioResource &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a9755d1f9bdb10e27e1b7d5f6a008caa1">cacheMusic</a> = new()</td></tr>
+<tr class="memitem:a5f4c90deaace9ae8950f29b6c0d4b6b5" id="r_a5f4c90deaace9ae8950f29b6c0d4b6b5"><td class="memItemLeft"><a class="el" href="class_music_data.html">MusicData</a>&#160;</td><td class="memItemRight"><a class="el" href="#a5f4c90deaace9ae8950f29b6c0d4b6b5">current</a></td></tr>
+<tr class="memitem:a12d64d224452db56a2b3c810bb8f9eee" id="r_a12d64d224452db56a2b3c810bb8f9eee"><td class="memItemLeft"><a class="el" href="class_music_data.html">MusicData</a>&#160;</td><td class="memItemRight"><a class="el" href="#a12d64d224452db56a2b3c810bb8f9eee">dataDefault</a></td></tr>
+<tr class="memitem:ac911e3d67cbe09010647845b15cb4682" id="r_ac911e3d67cbe09010647845b15cb4682"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#ac911e3d67cbe09010647845b15cb4682">transitionLength</a> = 1.5f</td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentation des fonctions membres</h2>
+<a id="a175099343c1b93409e42144f48889754" name="a175099343c1b93409e42144f48889754"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a175099343c1b93409e42144f48889754">&#9670;&#160;</a></span>AddMusic()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void MusicService.AddMusic </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_music_data.html">MusicData</a></td>          <td class="paramname"><span class="paramname"><em>data</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#a3da4f283f433dfc84628440e4e0c07a2">allData</a>, <a class="el" href="class_music_data.html#a0f1eaed7c094a4c0dc7efa8499927277">MusicData.clipRef</a>, <a class="el" href="class_music_data.html#a33535837816db66d56b6318ec8a1db4e">MusicData.id</a>, et <a class="el" href="#a0209d98ee19e7c2c504ac10f7b9685a2">Refresh()</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="class_player.html#a395c273f4e2fdd87fc8beef4ae797b56">Player.OnTriggerEnter()</a>.</p>
+
+</div>
+</div>
+<a id="a6396ce8ecc444f3be82f3c77bd5b6bbc" name="a6396ce8ecc444f3be82f3c77bd5b6bbc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6396ce8ecc444f3be82f3c77bd5b6bbc">&#9670;&#160;</a></span>Awake()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void MusicService.Awake </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#acb673407b4d49e1fdda99473d4213b8e">audioSource</a>.</p>
+
+</div>
+</div>
+<a id="a8c00d6e7bceb68976fea6b23d9e00422" name="a8c00d6e7bceb68976fea6b23d9e00422"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8c00d6e7bceb68976fea6b23d9e00422">&#9670;&#160;</a></span>ChangeMusic()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">IEnumerator MusicService.ChangeMusic </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_music_data.html">MusicData</a></td>          <td class="paramname"><span class="paramname"><em>newData</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#acb673407b4d49e1fdda99473d4213b8e">audioSource</a>, <a class="el" href="#a9755d1f9bdb10e27e1b7d5f6a008caa1">cacheMusic</a>, <a class="el" href="class_music_data.html#a0f1eaed7c094a4c0dc7efa8499927277">MusicData.clipRef</a>, <a class="el" href="#a5f4c90deaace9ae8950f29b6c0d4b6b5">current</a>, <a class="el" href="class_music_data.html#a33535837816db66d56b6318ec8a1db4e">MusicData.id</a>, <a class="el" href="#ac911e3d67cbe09010647845b15cb4682">transitionLength</a>, et <a class="el" href="class_music_data.html#ad537e12ad81230ee0740d4fdb93292c9">MusicData.volume</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="#a0209d98ee19e7c2c504ac10f7b9685a2">Refresh()</a>.</p>
+
+</div>
+</div>
+<a id="ac7fdb91f5aa84c385e881864226925d3" name="ac7fdb91f5aa84c385e881864226925d3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac7fdb91f5aa84c385e881864226925d3">&#9670;&#160;</a></span>OnDestroy()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void MusicService.OnDestroy </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#a9755d1f9bdb10e27e1b7d5f6a008caa1">cacheMusic</a>.</p>
+
+</div>
+</div>
+<a id="adab03d7f5414071061c1c793ea8f4765" name="adab03d7f5414071061c1c793ea8f4765"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adab03d7f5414071061c1c793ea8f4765">&#9670;&#160;</a></span>OnEnable()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void MusicService.OnEnable </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a0209d98ee19e7c2c504ac10f7b9685a2" name="a0209d98ee19e7c2c504ac10f7b9685a2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0209d98ee19e7c2c504ac10f7b9685a2">&#9670;&#160;</a></span>Refresh()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void MusicService.Refresh </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#a3da4f283f433dfc84628440e4e0c07a2">allData</a>, <a class="el" href="#a8c00d6e7bceb68976fea6b23d9e00422">ChangeMusic()</a>, <a class="el" href="#a5f4c90deaace9ae8950f29b6c0d4b6b5">current</a>, et <a class="el" href="#a12d64d224452db56a2b3c810bb8f9eee">dataDefault</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="#a175099343c1b93409e42144f48889754">AddMusic()</a>, et <a class="el" href="#a5ad8952040472bfec6b37e97f9c43c5c">RemoveMusic()</a>.</p>
+
+</div>
+</div>
+<a id="a5ad8952040472bfec6b37e97f9c43c5c" name="a5ad8952040472bfec6b37e97f9c43c5c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5ad8952040472bfec6b37e97f9c43c5c">&#9670;&#160;</a></span>RemoveMusic()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void MusicService.RemoveMusic </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_music_data.html">MusicData</a></td>          <td class="paramname"><span class="paramname"><em>data</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="reference">Références <a class="el" href="#a3da4f283f433dfc84628440e4e0c07a2">allData</a>, <a class="el" href="class_music_data.html#a33535837816db66d56b6318ec8a1db4e">MusicData.id</a>, et <a class="el" href="#a0209d98ee19e7c2c504ac10f7b9685a2">Refresh()</a>.</p>
+
+<p class="reference">Référencé par <a class="el" href="class_player.html#afc0fc1efdf2962397b6842ad6c3ff364">Player.OnTriggerExit()</a>.</p>
+
+</div>
+</div>
 <a id="a6e4cca0fce382e0373da5dd010e7a0e8" name="a6e4cca0fce382e0373da5dd010e7a0e8"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6e4cca0fce382e0373da5dd010e7a0e8">&#9670;&#160;</a></span>StartService()</h2>
 
@@ -160,6 +358,151 @@ Fonctions membres publiques</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Documentation des données membres</h2>
+<a id="a3da4f283f433dfc84628440e4e0c07a2" name="a3da4f283f433dfc84628440e4e0c07a2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3da4f283f433dfc84628440e4e0c07a2">&#9670;&#160;</a></span>allData</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">Dictionary&lt;string, <a class="el" href="class_music_data.html">MusicData</a>&gt; MusicService.allData = new()</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a175099343c1b93409e42144f48889754">AddMusic()</a>, <a class="el" href="#a0209d98ee19e7c2c504ac10f7b9685a2">Refresh()</a>, et <a class="el" href="#a5ad8952040472bfec6b37e97f9c43c5c">RemoveMusic()</a>.</p>
+
+</div>
+</div>
+<a id="acb673407b4d49e1fdda99473d4213b8e" name="acb673407b4d49e1fdda99473d4213b8e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acb673407b4d49e1fdda99473d4213b8e">&#9670;&#160;</a></span>audioSource</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">AudioSource MusicService.audioSource</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a6396ce8ecc444f3be82f3c77bd5b6bbc">Awake()</a>, et <a class="el" href="#a8c00d6e7bceb68976fea6b23d9e00422">ChangeMusic()</a>.</p>
+
+</div>
+</div>
+<a id="a9755d1f9bdb10e27e1b7d5f6a008caa1" name="a9755d1f9bdb10e27e1b7d5f6a008caa1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9755d1f9bdb10e27e1b7d5f6a008caa1">&#9670;&#160;</a></span>cacheMusic</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">Dictionary&lt;string, AudioResource&gt; MusicService.cacheMusic = new()</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a8c00d6e7bceb68976fea6b23d9e00422">ChangeMusic()</a>, et <a class="el" href="#ac7fdb91f5aa84c385e881864226925d3">OnDestroy()</a>.</p>
+
+</div>
+</div>
+<a id="a5f4c90deaace9ae8950f29b6c0d4b6b5" name="a5f4c90deaace9ae8950f29b6c0d4b6b5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5f4c90deaace9ae8950f29b6c0d4b6b5">&#9670;&#160;</a></span>current</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_music_data.html">MusicData</a> MusicService.current</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a8c00d6e7bceb68976fea6b23d9e00422">ChangeMusic()</a>, et <a class="el" href="#a0209d98ee19e7c2c504ac10f7b9685a2">Refresh()</a>.</p>
+
+</div>
+</div>
+<a id="a12d64d224452db56a2b3c810bb8f9eee" name="a12d64d224452db56a2b3c810bb8f9eee"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a12d64d224452db56a2b3c810bb8f9eee">&#9670;&#160;</a></span>dataDefault</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_music_data.html">MusicData</a> MusicService.dataDefault</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a0209d98ee19e7c2c504ac10f7b9685a2">Refresh()</a>.</p>
+
+</div>
+</div>
+<a id="ac911e3d67cbe09010647845b15cb4682" name="ac911e3d67cbe09010647845b15cb4682"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac911e3d67cbe09010647845b15cb4682">&#9670;&#160;</a></span>transitionLength</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float MusicService.transitionLength = 1.5f</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Référencé par <a class="el" href="#a8c00d6e7bceb68976fea6b23d9e00422">ChangeMusic()</a>.</p>
 
 </div>
 </div>

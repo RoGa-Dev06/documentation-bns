@@ -148,6 +148,8 @@ Graphe d'héritage de NpcFactory:</div>
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Fonctions membres publiques</h2></td></tr>
 <tr class="memitem:a621d21ac7969e3a2b505649dfa1ca87f" id="r_a621d21ac7969e3a2b505649dfa1ca87f"><td class="memItemLeft"><a class="el" href="interface_i_npc_product.html">INpcProduct</a>&#160;</td><td class="memItemRight"><a class="el" href="#a621d21ac7969e3a2b505649dfa1ca87f">GetProduct</a> (Vector3 position)</td></tr>
+<tr class="memitem:a978b6124edc3d9daeac14a1f6e1d3264" id="r_a978b6124edc3d9daeac14a1f6e1d3264"><td class="memItemLeft"><a class="el" href="interface_i_npc_product.html">INpcProduct</a>&#160;</td><td class="memItemRight"><a class="el" href="#a978b6124edc3d9daeac14a1f6e1d3264">GetProduct&lt; T &gt;</a> (Vector3 position, T[] prefabs)</td></tr>
+<tr class="memitem:a75d1b9b3564295aa9bb13d963ab13498" id="r_a75d1b9b3564295aa9bb13d963ab13498"><td class="memItemLeft">T&#160;</td><td class="memItemRight"><a class="el" href="#a75d1b9b3564295aa9bb13d963ab13498">RandomPrefab&lt; T &gt;</a> (T[] prefabs)</td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentation des fonctions membres</h2>
 <a id="a621d21ac7969e3a2b505649dfa1ca87f" name="a621d21ac7969e3a2b505649dfa1ca87f"></a>
@@ -173,7 +175,65 @@ Fonctions membres publiques</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Référencé par <a class="el" href="class_npc_generator.html#adc2271627e7250b9ce3951b27db6e8b7">NpcGenerator.GenerateTheNpc()</a>.</p>
+<p class="reference">Référencé par <a class="el" href="class_npc_generator.html#adc2271627e7250b9ce3951b27db6e8b7">NpcGenerator.GenerateTheNpc()</a>, et <a class="el" href="#a978b6124edc3d9daeac14a1f6e1d3264">GetProduct&lt; T &gt;()</a>.</p>
+
+</div>
+</div>
+<a id="a978b6124edc3d9daeac14a1f6e1d3264" name="a978b6124edc3d9daeac14a1f6e1d3264"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a978b6124edc3d9daeac14a1f6e1d3264">&#9670;&#160;</a></span>GetProduct&lt; T &gt;()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="interface_i_npc_product.html">INpcProduct</a> <a class="el" href="#a621d21ac7969e3a2b505649dfa1ca87f">NpcFactory.GetProduct</a>&lt; T &gt; </td>
+          <td>(</td>
+          <td class="paramtype">Vector3</td>          <td class="paramname"><span class="paramname"><em>position</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T[]</td>          <td class="paramname"><span class="paramname"><em>prefabs</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="typeconstraint">
+<dl><dt><b>Contraintes de type</b></dt><dd>
+<table border="0" cellspacing="2" cellpadding="0">
+<tr><td valign="top"><em>T</em></td><td>&#160;:</td><td valign="top"><em>MonoBehaviour</em></td><td>&#160;</td></tr>
+<tr><td valign="top"><em>T</em></td><td>&#160;:</td><td valign="top"><em><a class="el" href="interface_i_npc_product.html">INpcProduct</a></em></td><td>&#160;</td></tr>
+</table>
+</dd>
+</dl>
+</div>
+
+<p class="reference">Références <a class="el" href="#a621d21ac7969e3a2b505649dfa1ca87f">GetProduct()</a>.</p>
+
+</div>
+</div>
+<a id="a75d1b9b3564295aa9bb13d963ab13498" name="a75d1b9b3564295aa9bb13d963ab13498"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a75d1b9b3564295aa9bb13d963ab13498">&#9670;&#160;</a></span>RandomPrefab&lt; T &gt;()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">T NpcFactory.RandomPrefab&lt; T &gt; </td>
+          <td>(</td>
+          <td class="paramtype">T[]</td>          <td class="paramname"><span class="paramname"><em>prefabs</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="typeconstraint">
+<dl><dt><b>Contraintes de type</b></dt><dd>
+<table border="0" cellspacing="2" cellpadding="0">
+<tr><td valign="top"><em>T</em></td><td>&#160;:</td><td valign="top"><em>MonoBehaviour</em></td><td>&#160;</td></tr>
+<tr><td valign="top"><em>T</em></td><td>&#160;:</td><td valign="top"><em><a class="el" href="interface_i_npc_product.html">INpcProduct</a></em></td><td>&#160;</td></tr>
+</table>
+</dd>
+</dl>
+</div>
 
 </div>
 </div>

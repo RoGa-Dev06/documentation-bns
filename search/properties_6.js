@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['player_0',['Player',['../class_ally_follow_mgr.html#af9de989817df81a5792e286f2178c020',1,'AllyFollowMgr']]],
-  ['playertrans_1',['playerTrans',['../class_ally_follow_mgr.html#ae96682228e30404fa9eace01312bc6c3',1,'AllyFollowMgr']]]
+  ['leftarmed_0',['LeftArmed',['../class_armed_mgr.html#abceea18905f83115d818e70e7a35610b',1,'ArmedMgr']]],
+  ['look_1',['look',['../class_input_service.html#a2d737d9c0750b379c3595e2ea17278a2',1,'InputService']]]
 ];

@@ -16,6 +16,5 @@ var class_test_player =
     [ "runSpeed", "class_test_player.html#a3420f0dddf395f1130c5f6a31d66db3e", null ],
     [ "timeSinceJump", "class_test_player.html#a7a4937c7b8e1a840a02a6c0af3c13171", null ],
     [ "walkSpeed", "class_test_player.html#aa744861bea1307bedf000e7cd223fd82", null ],
-    [ "yaw", "class_test_player.html#a62f8f1e94bd07cc9926ec3dbee9037a5", null ],
-    [ "AllyFollowAction", "class_test_player.html#a0f02f3de3b4b1bdf1297112198ca42c8", null ]
+    [ "yaw", "class_test_player.html#a62f8f1e94bd07cc9926ec3dbee9037a5", null ]
 ];

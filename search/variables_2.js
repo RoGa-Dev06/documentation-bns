@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['cam_0',['cam',['../class_test_player.html#ab5750840430c751c79ba98571d224764',1,'TestPlayer']]],
-  ['currentmap_1',['currentMap',['../class_input_service.html#a6107a1ccd4e2405c81d4d62753172f05',1,'InputService']]]
+  ['bowhash_0',['BowHash',['../class_npc_system_mgr.html#ab264d66d232e77ca19ec29e0fa77138c',1,'NpcSystemMgr']]],
+  ['bowinsteadofgreet_1',['bowInsteadOfGreet',['../class_npc_player_sensor.html#a1a67b50d804fd7ca72cd5e94feb49df9',1,'NpcPlayerSensor']]]
 ];

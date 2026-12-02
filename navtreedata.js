@@ -31,7 +31,7 @@ var NAVTREE =
       [ "Hiérarchie des classes", "hierarchy.html", "hierarchy" ],
       [ "Membres de classe", "functions.html", [
         [ "Tout", "functions.html", "functions_dup" ],
-        [ "Fonctions", "functions_func.html", null ],
+        [ "Fonctions", "functions_func.html", "functions_func" ],
         [ "Variables", "functions_vars.html", null ],
         [ "Propriétés", "functions_prop.html", null ],
         [ "Événements", "functions_evnt.html", null ]
@@ -51,7 +51,9 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "_ally_8cs.html",
-"class_npc_product_mb.html#ae5d3e83a87b0a03102e7c3711cbce092"
+"class_music_service.html#a6396ce8ecc444f3be82f3c77bd5b6bbc",
+"class_npc_system_mgr.html#ab9291989bfcfc0293e30ae2954acfb33",
+"interface_i_movment.html#a75b7b4bc90975243f77030e9a60c7973"
 ];
 
 const SYNCONMSG = 'cliquez pour désactiver la synchronisation du panel';
